@@ -6994,5 +6994,13 @@
   "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution|dad0c9dddbc5c7874d85249db2c1d4364a4d7752488b7be161e1526777169416": {
     "seen_at": "2026-11-28T21:31:57.991346+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html|7956c8092f5f5f66c5441b57c5f7eb9b28f6f8a7e6ef1c596a86654972553c11": {
+    "seen_at": "2026-11-29T11:28:28.877127+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted|15d909124d80a26a7ef5c1007122734834fb6c5953577281ba48ebda3fde3175": {
+    "seen_at": "2026-11-29T11:28:28.877225+00:00",
+    "source": "securityweek"
   }
 }
