@@ -7002,5 +7002,17 @@
   "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted|15d909124d80a26a7ef5c1007122734834fb6c5953577281ba48ebda3fde3175": {
     "seen_at": "2026-11-29T11:28:28.877225+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records|97ee500bf08dad49e42e4dd9028f4ff868002c1b53cde41e64909f0f40d00d83": {
+    "seen_at": "2026-11-29T19:30:29.087244+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits|21166227f8e6c7a6846cea182847901acb0e8662c5c4230397f741a3e3bb87cf": {
+    "seen_at": "2026-11-29T19:30:29.087260+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat|b539123b1ae73fd87dfcd160a087c22236d03bf024b59a38480ea6eec8394ac3": {
+    "seen_at": "2026-11-29T19:30:29.087267+00:00",
+    "source": "bleepingcomputer"
   }
 }
