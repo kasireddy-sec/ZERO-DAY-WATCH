@@ -7014,5 +7014,41 @@
   "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat|b539123b1ae73fd87dfcd160a087c22236d03bf024b59a38480ea6eec8394ac3": {
     "seen_at": "2026-11-29T19:30:29.087267+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach|f290a584d987cee15408a3ec2d87a2eeb36fd2c12999454f48c831ddb2b78674": {
+    "seen_at": "2026-11-30T11:00:38.454084+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys|3063926f5cac0ef93c599bb24d37de06f662e8f768f874ea490e4bf31302604c": {
+    "seen_at": "2026-11-30T11:00:38.454099+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html|c1aa3362a0d1d9bc0a8cccc6bc37cace7c86ab3f0a0d7d8b856f8b6fc805d825": {
+    "seen_at": "2026-11-30T11:00:38.454109+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html|5884898547eb9f6534e57d0d1f404b339f3af7eaf3f3ec7c8c62224e2099c66d": {
+    "seen_at": "2026-11-30T11:00:38.454113+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html|d144a63dec678898be913e10743efe5863d5c3912853e85a56d3648313702308": {
+    "seen_at": "2026-11-30T11:00:38.454115+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html|f1a0c66f80bbeff7531a563f7cc045a5f69cfffaa1ba8bfc610ea3b3bee7cd89": {
+    "seen_at": "2026-11-30T11:00:38.454124+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html|3f4772066493ad624437955d302c6deae5649fb7d6e05eb839276435afa30d3b": {
+    "seen_at": "2026-11-30T11:00:38.454127+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people|2817cb3b83d816f2316f609b588457985202ac2d0000044d01f796dcb6f505bc": {
+    "seen_at": "2026-11-30T11:00:38.454178+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack|ea563b478a1c30d278680ccdc86d433202583bfe3f1e33e9e24ad11d34ea8937": {
+    "seen_at": "2026-11-30T11:00:38.454180+00:00",
+    "source": "securityweek"
   }
 }
