@@ -7130,5 +7130,113 @@
   "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages|510bcd0805b101f10a35d4a5e348da8f37147ad54d2fac087844068b954c293d": {
     "seen_at": "2026-12-01T00:00:43.460889+00:00",
     "source": "rapid7"
+  },
+  "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification|873103695e45cfb17be141cb9625eca6b3c9b87de036e378b365b1c4cd1dc92b": {
+    "seen_at": "2026-12-01T15:50:41.616270+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected|ecc46eab44451c6c20f36051399d46e72e531697ab88d977393cbdce4d41a398": {
+    "seen_at": "2026-12-01T15:50:41.616289+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday|9fccffa2c0ff41e40a0afaf540dcd3a3eb024c28c53fdf915dd11e542522aa91": {
+    "seen_at": "2026-12-01T15:50:41.616294+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud|c0690e8827a424e15798d95991100fdd7bf7ba7242758d978a7cf6da369d5da0": {
+    "seen_at": "2026-12-01T15:50:41.616297+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies|ce2936d47d6793b60c2bee4d1471c08f296185946eac01f8461c8158616ab1de": {
+    "seen_at": "2026-12-01T15:50:41.616300+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn|b39db5fa660911c03d368a184573b8ddc6bc22bb14aa9158ac8344dc074e9843": {
+    "seen_at": "2026-12-01T15:50:41.616304+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach|8ef60cca9994fab5fb963c54171f8fd0af7bcaa28d8cd07257e1591a9f22fb1b": {
+    "seen_at": "2026-12-01T15:50:41.616307+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html|40b726800f27f4dfa0a0a95ac9d6bdd571a87d5022143e73e220bce3f7feba49": {
+    "seen_at": "2026-12-01T15:50:41.616310+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html|8845b3d650df8c705a1c34fa2199dbea6017ef483e88eaa80a0ef79ea24722f6": {
+    "seen_at": "2026-12-01T15:50:41.616313+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html|0239632c345f5a4ae21106e52cc454bdd3b29c747d7e27d082cc97d929bddacc": {
+    "seen_at": "2026-12-01T15:50:41.616316+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html|edf02c34102310880fa26b76cb22dbb6a69d6a30e4dc147f3ec62f6efd2e215c": {
+    "seen_at": "2026-12-01T15:50:41.616319+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html|2f193adbe631a818beabd948551e04123d6902500445f19fafa455cccc6abb14": {
+    "seen_at": "2026-12-01T15:50:41.616322+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html|27ae26fad37d6771f944670221f75e5ac66c0cae54f8f6dc8309d4583a94c87f": {
+    "seen_at": "2026-12-01T15:50:41.616325+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html|6ffeabb53d99fbfbc9e1de5f14db4876a240918b4d1f9847328211c858af2377": {
+    "seen_at": "2026-12-01T15:50:41.616328+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html|8da0270f92cb6bf44f178aed0e7b95e576a9cfd5e429c597c829a5b91b06ccbb": {
+    "seen_at": "2026-12-01T15:50:41.616331+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html|4c0ccb3b0afed8d501b0e1a0d55ee9403ff9a4d03ffe02c05a53fa7772e86741": {
+    "seen_at": "2026-12-01T15:50:41.616335+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html|ba7646bb2cc9c1b962b33465d1eed9de2c8dff6315630f8e0fec4246dc5444df": {
+    "seen_at": "2026-12-01T15:50:41.616338+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html|02fa28e9e82d46d0964400f846f9de32e6d165501b4dcdbc3ae1331487623267": {
+    "seen_at": "2026-12-01T15:50:41.616352+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html|1904cee18ca852ac183402f466296fe5f0859f423bbac67834b58dac8169ef02": {
+    "seen_at": "2026-12-01T15:50:41.616360+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/easydns-data-breach-impacts-customer-information|a753197f522cc221951f9ccb93a0a41db8f9430fd5c6893d1a86be4a07678433": {
+    "seen_at": "2026-12-01T15:50:41.616390+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks|f9bc3485826cc16a8f4d3e79036736e19c89e81686196eabe23256bc81b3b544": {
+    "seen_at": "2026-12-01T15:50:41.616393+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc|7e086d84620e49d7205a8d728c6712e18a59c80d7e15e57febd87d19d981ed54": {
+    "seen_at": "2026-12-01T15:50:41.616396+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation|059818d172cc0b5034cb3a37f2df4a38ca39b3f9f1eba16300f2f878d3c9c1d1": {
+    "seen_at": "2026-12-01T15:50:41.616398+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline|ebc831676ff8f7568c17a2480a24045fc0c4a7a64682fa3fe902c08c923fa6f0": {
+    "seen_at": "2026-12-01T15:50:41.616402+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching|6d7ed576478cd9568fa94406e836b837060e078c53e6b8fe911e55ea26adcef0": {
+    "seen_at": "2026-12-01T15:50:41.616404+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera|51c002e4e3367a0a7e549d14e214ca773e83190907d2e570d0c3fc31ae32815e": {
+    "seen_at": "2026-12-01T15:50:41.616408+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns|8c71f31c8ca00d0f2956cf70b34136b42e8dce98be8ab3e4a80ac373252c1dd0": {
+    "seen_at": "2026-12-01T15:50:41.616411+00:00",
+    "source": "securityweek"
   }
 }
