@@ -7050,5 +7050,85 @@
   "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack|ea563b478a1c30d278680ccdc86d433202583bfe3f1e33e9e24ad11d34ea8937": {
     "seen_at": "2026-11-30T11:00:38.454180+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|3b637b689cc91fd43742ecea389f4e8ec618c85f0abd147be5756aaa733c3378": {
+    "seen_at": "2026-12-01T00:00:43.460671+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|6e41706db69f0691259467f1d77c1fd310b48b88757ff8a11f8dcd1ea65001fc": {
+    "seen_at": "2026-12-01T00:00:43.460689+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes|611bf0fefc52700eafd61dc43039f7fd9a734586bb4cd75d99e50c6c081147f7": {
+    "seen_at": "2026-12-01T00:00:43.460765+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach|9f7fbcfc4c8d77bb51601a4d0ba37989eb596a87b30153599b6d3255cc6e6ede": {
+    "seen_at": "2026-12-01T00:00:43.460770+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach|27a771be84dafb4c882db8f4b02eaab7abc4238a9f614f8089c30e0ae20d9a71": {
+    "seen_at": "2026-12-01T00:00:43.460773+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites|aa4b1a2597193dd99b11a92a1d8cbb996e1ea775d9f4e7d2607e369750c19445": {
+    "seen_at": "2026-12-01T00:00:43.460776+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice|f20423d7d7741343d6cb7d87d55b27ead8645f11fe15922f8616d808d06d6c4d": {
+    "seen_at": "2026-12-01T00:00:43.460779+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html|c483951d3d38e159010696ed568abecbc29377162406eecf7b5ccc644a9de986": {
+    "seen_at": "2026-12-01T00:00:43.460782+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html|7dd496c41183378be4266e3e709a713ce81d4dfb8b3278202b16af57633a78ab": {
+    "seen_at": "2026-12-01T00:00:43.460784+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html|f60203fd0b104c20d74e023eeb01ae414238c5a789f65e49723bdfb5be516d4a": {
+    "seen_at": "2026-12-01T00:00:43.460787+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html|debbab7dc0e0ae2eb4cba59b66006cd50d3b2988f3860d778a4218b5705959f8": {
+    "seen_at": "2026-12-01T00:00:43.460790+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html|c44dba3476dbcf7adab418bb96f515a589fe160d604e31dbdc845e9bb092c6d3": {
+    "seen_at": "2026-12-01T00:00:43.460793+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html|3bf5deda0c49068f5d99909cab15fcc711719a84c60a686b6d789ec5abc2ae5c": {
+    "seen_at": "2026-12-01T00:00:43.460797+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html|37be16e27aadb2cdac282909d8a5f3d6e3521d5575d6c4055d0c52a53c0981fc": {
+    "seen_at": "2026-12-01T00:00:43.460802+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html|a08e62c15158eb16cc77226549d6c80bfdde98d8342a89fe717df321c64c7c9e": {
+    "seen_at": "2026-12-01T00:00:43.460821+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data|c1e8263afca0f3795ec3647171d6665dcfedb5ea69453aff4d71cd4ba2c85399": {
+    "seen_at": "2026-12-01T00:00:43.460860+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks|d5081f1730edb2c1a25aa5bcb1bdfa57abc06a9b0075cd4dfe0d5e43709ecece": {
+    "seen_at": "2026-12-01T00:00:43.460862+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack|7969ffc957b0c78cbdc12327b521bd16f7454adef05000d3f985d550c1066f35": {
+    "seen_at": "2026-12-01T00:00:43.460865+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask|61ff617a7e0e3bc48f38f838f2085319fe74124028154fdd0fb6f06f7171b5a6": {
+    "seen_at": "2026-12-01T00:00:43.460867+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages|510bcd0805b101f10a35d4a5e348da8f37147ad54d2fac087844068b954c293d": {
+    "seen_at": "2026-12-01T00:00:43.460889+00:00",
+    "source": "rapid7"
   }
 }
