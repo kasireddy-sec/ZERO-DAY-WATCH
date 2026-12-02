@@ -7238,5 +7238,85 @@
   "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns|8c71f31c8ca00d0f2956cf70b34136b42e8dce98be8ab3e4a80ac373252c1dd0": {
     "seen_at": "2026-12-01T15:50:41.616411+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions|5e97f454e13dbc9526cd6d61a49a20e626791f2c42ac20c35745ec5598aa7a76": {
+    "seen_at": "2026-12-02T13:33:05.878389+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials|5ee154ec50617e3ed1e613ac3ecc06ebc9c47a21e264d67e546925c5b1ed52cb": {
+    "seen_at": "2026-12-02T13:33:05.878407+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists|3ddf8e2a2308fbad3959b47e552ad451f54a2c80b2f20371c348c4f9036ca934": {
+    "seen_at": "2026-12-02T13:33:05.878411+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features|e159819e9f20a8dcc5c6fe9e11f6203bafb9eb1d30e58163ae6d8bc0c1f70b9f": {
+    "seen_at": "2026-12-02T13:33:05.878414+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates|79392aa13eefe5d309850291c18aff94fb91d1e5109acabc2487b4a122dbbf56": {
+    "seen_at": "2026-12-02T13:33:05.878417+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html|347129d1ed9dae508fedd7320dcadef5cd0de7a0214c7a4c493ae8be51a487a0": {
+    "seen_at": "2026-12-02T13:33:05.878420+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html|c69da073d13effeea53f7c9bd4ea21a4fbcedb645e54eda7d081d89ace630e43": {
+    "seen_at": "2026-12-02T13:33:05.878423+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html|1f373ff4dfdda5cdd65b4b5700af998b48a178199024b24cc5b62f0d590c1280": {
+    "seen_at": "2026-12-02T13:33:05.878425+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html|139543c3a0aabb0bfe84302092ac522311b08316044cb6a8418bdab1700a0565": {
+    "seen_at": "2026-12-02T13:33:05.878428+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html|96e60a6d69141e4ffc045d9fcdf197d4aa729492e2fe451cf4c35541fff7ce2d": {
+    "seen_at": "2026-12-02T13:33:05.878431+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html|e3209b6d891ede7cbe1791f594308d276ae974946fb0c2ab87247267c9bae53d": {
+    "seen_at": "2026-12-02T13:33:05.878434+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html|b15e121bc4545b431854d8ea9a36c0ecff109791c3191269daa2d34d7bd73700": {
+    "seen_at": "2026-12-02T13:33:05.878442+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million|b74704bcd46b42b4e652f0aff0e20cc2c202cb4ffcf0593eb7eb8cb81f95d83b": {
+    "seen_at": "2026-12-02T13:33:05.878493+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones|42364ba236eb630bafec09c1fc1f057d139923f0b4f70d402ef9991b9d2b3126": {
+    "seen_at": "2026-12-02T13:33:05.878496+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat|e5fc5c17e035295ce72cc3f25bdd9508d7f01637806eb96d340345fbb0dc72c1": {
+    "seen_at": "2026-12-02T13:33:05.878498+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance|ac86d8d50e86d1dc5a102cff99d86a346301851cc0f20e653879d5318f86a876": {
+    "seen_at": "2026-12-02T13:33:05.878501+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round|3e61f9343fe0a3fc08425a738438d1a381e01881f038b48db177ae3711827492": {
+    "seen_at": "2026-12-02T13:33:05.878503+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals|e58fb61349c3aec0be4c0848a7499f0fb6b2e07234e10c41eadca7e3509219da": {
+    "seen_at": "2026-12-02T13:33:05.878506+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages|5671016faa6ba6a8d9e1841909e4ed236b30868bcca261b73d9d8ef351026f87": {
+    "seen_at": "2026-12-02T13:33:05.878526+00:00",
+    "source": "rapid7"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-114938|62e6cbdf9d4dacda940b7152ebdc2a9e3aecef7af10d89347a5426189d1d20e3": {
+    "seen_at": "2026-12-02T13:33:05.878576+00:00",
+    "source": "palo_alto"
   }
 }
