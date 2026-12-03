@@ -7318,5 +7318,125 @@
   "https://security.paloaltonetworks.com/CVE-2026-114938|62e6cbdf9d4dacda940b7152ebdc2a9e3aecef7af10d89347a5426189d1d20e3": {
     "seen_at": "2026-12-02T13:33:05.878576+00:00",
     "source": "palo_alto"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data|e1949d0618139b1c8a1b0b1d3aea6b5a4f632340eaa40b932644b9c34825f0da": {
+    "seen_at": "2026-12-03T16:20:51.290193+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million|1bf8c119f74e22679992658c250218a83df311b413e254edf3f72e45783f0e04": {
+    "seen_at": "2026-12-03T16:20:51.290233+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults|ed69f13512448d81c288c6c503db4f555d134ce24314bb01a7b163517190a605": {
+    "seen_at": "2026-12-03T16:20:51.290236+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html|4dbf562741bf42664a257910051b26b34fdc329f23aed95a5398345021b2cda6": {
+    "seen_at": "2026-12-03T16:20:51.290240+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html|d80f89538acdc289ff832c879d8380811c2f6d782df5ab98681b9422200584de": {
+    "seen_at": "2026-12-03T16:20:51.290243+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html|ca81eeb4e94ea3db04aefcdec700f3efc2a0e9e91549df67ad4d9c9cd0e513f3": {
+    "seen_at": "2026-12-03T16:20:51.290246+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html|84e6814e9e65f5f5659840f93b4c33246a6ad1b08b00a2032b2e2fe221a83621": {
+    "seen_at": "2026-12-03T16:20:51.290249+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html|96f2cf302d9f84b27d4a89d31aecda9b178270d014a7cf4bb8b945aa761eceb8": {
+    "seen_at": "2026-12-03T16:20:51.290252+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html|d4357f690b7dda716f71cca2a531ef54527b72f10af5035d58b69f1067ae6e1e": {
+    "seen_at": "2026-12-03T16:20:51.290255+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html|00fbcf62bf2706feaa813dbacd085df3e7103aeeb28f16c7cef7a3e3cef19a41": {
+    "seen_at": "2026-12-03T16:20:51.290258+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html|8378f9b8d5380389c9b5b873bc009ef85425672e089e3c0360baaa959d252f5b": {
+    "seen_at": "2026-12-03T16:20:51.290261+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html|cea6a3217042c10e5dd2bbb292de28ffb1877066261a7f1fddd04eca05bf98d2": {
+    "seen_at": "2026-12-03T16:20:51.290263+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html|8e5c1337236f170890ce8a8877cfcdb11ffe3024d803d730868fca18a9a74886": {
+    "seen_at": "2026-12-03T16:20:51.290265+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html|54daee6b7f3c3a4d249c7a9522a654d7943512c4e29968d4b92ff7e2a39f3f40": {
+    "seen_at": "2026-12-03T16:20:51.290268+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html|890bf73ebb9e07a251f0c82751166a309ff5b40423bc1f88228b986b78be9857": {
+    "seen_at": "2026-12-03T16:20:51.290273+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html|5ded4ad36e1de35996ade8a6ae21fbbaad46147261c12f1227b77e9bf76a0130": {
+    "seen_at": "2026-12-03T16:20:51.290277+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html|646a5a8b11b6932a7788139f03ee535d3ad53a87ee33d9061d77d9249480fe61": {
+    "seen_at": "2026-12-03T16:20:51.290312+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders|3bd91cafd918706d35b30960bded75c9aa9f30d8d7659b3a551fa343600d9bca": {
+    "seen_at": "2026-12-03T16:20:51.290328+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography|edf7e7e0bb13bb8d2bacc6a58a384df8329c9d702e9663ae115c3d7f126d1ade": {
+    "seen_at": "2026-12-03T16:20:51.290331+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso|04ec245b643df32843b35361f559ad8c1b5af11f3f39a0ab00fa3676bdbbd5e1": {
+    "seen_at": "2026-12-03T16:20:51.290333+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce|d6916b8a03afca1c91dd67ff0fee7a4522d346990fde4b6fdf08a2196aa6f1d5": {
+    "seen_at": "2026-12-03T16:20:51.290336+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims|68959c07ca3f612604864a2650c5fc2c9fa3c7c65c22f8b28aa2c8133825d67b": {
+    "seen_at": "2026-12-03T16:20:51.290338+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform|29474fbcad61629303c6dac53475fe04fa46fc6c8da01e10ace80030750e54cc": {
+    "seen_at": "2026-12-03T16:20:51.290341+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections|412ec01829e05a1948e36a4a1d29b822c48fc493be22e049ef1bfaf1e8307003": {
+    "seen_at": "2026-12-03T16:20:51.290344+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round|ac1ee4fe85b847e7695520a28fb9eab0e063f0846b31ac3a51a2ffd2285bc4ba": {
+    "seen_at": "2026-12-03T16:20:51.290347+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model|992f4c0561673f72abd943466789655e6c98b80c08deffbdec0ab890638995df": {
+    "seen_at": "2026-12-03T16:20:51.290350+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding|83f828e5a6dbb55ab30696ad45b6e741b0452123890e0442bd360914786ba112": {
+    "seen_at": "2026-12-03T16:20:51.290352+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar|b592fa1e330cb9a43d61dbf90034a400a2a6c83e58e51899afd9dcc56029f6e1": {
+    "seen_at": "2026-12-03T16:20:51.290367+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs|79558b83957370df2faa6abc4a58fb579785f2251bb2a7c03dde42b434bb6774": {
+    "seen_at": "2026-12-03T16:20:51.290370+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2|6d5b9543e964fff466d750dea8d688e2349171b8b90a43689fab2026f9358a06": {
+    "seen_at": "2026-12-03T16:20:51.290373+00:00",
+    "source": "rapid7"
   }
 }
