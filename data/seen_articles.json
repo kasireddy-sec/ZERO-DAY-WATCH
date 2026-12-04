@@ -7438,5 +7438,85 @@
   "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2|6d5b9543e964fff466d750dea8d688e2349171b8b90a43689fab2026f9358a06": {
     "seen_at": "2026-12-03T16:20:51.290373+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|3fa2b08b2fbf156c25ab891be5c4c3ca81809915c9c5049faedba11c1a12803a": {
+    "seen_at": "2026-12-04T08:59:26.571853+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians|22a27e824364f8cad27e27249d94c90f2c42ac3188a2af3bb423deef0e9ae685": {
+    "seen_at": "2026-12-04T08:59:26.571933+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks|ef1fd3a9456a5ec7316b1118eb85e75a33507cdf92e7dcb00b74d4d1a73dad87": {
+    "seen_at": "2026-12-04T08:59:26.571938+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack|473aaafd344387341de449b46d203e9f9a84558f5aa50712408a209cc45de81b": {
+    "seen_at": "2026-12-04T08:59:26.571942+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts|98e4740ab42085bd217d19e91458843c122dc1af280c2cdc3d8d964f2e3d8c9e": {
+    "seen_at": "2026-12-04T08:59:26.571946+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack|bddba3f02431ee614a60516c2a232ec40065e4889cee2177f65ec542c7b2fa9b": {
+    "seen_at": "2026-12-04T08:59:26.571950+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html|e5eec98ede3eb388ce79cee7208867e73d3703b41ba7e68003bced67e6d4e82e": {
+    "seen_at": "2026-12-04T08:59:26.571953+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html|4271bcc028c125bee25d4dd50b9dbe6ed8c897a01f2083503404ff879598e370": {
+    "seen_at": "2026-12-04T08:59:26.571956+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html|a4243e280b39c6ede5196247009b959796f18ddd71e9bface66797fab0f765f4": {
+    "seen_at": "2026-12-04T08:59:26.571960+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html|cfa611eb3cde939c532119d6721612d30ee151f4297681cb3b72608a8e9e0bdd": {
+    "seen_at": "2026-12-04T08:59:26.571963+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html|c87dbf24971b1b7c25aa6940835a38d847b6c4de660a97ca20be7f81bc9e0871": {
+    "seen_at": "2026-12-04T08:59:26.571967+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html|5ea53ccd93bf5a45ee6afc8c48059c9a467eaa999c37a06e20751b4d7b78adf0": {
+    "seen_at": "2026-12-04T08:59:26.571970+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html|58e500b70dd6062abb43d96edc04ef39b2fc17355a0dc2f61707450f6e237787": {
+    "seen_at": "2026-12-04T08:59:26.571973+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html|107ea6d90192ccd0526c5f6a6db554a83b1f8f185b307f69d2f22dfc42528cfd": {
+    "seen_at": "2026-12-04T08:59:26.571977+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html|2d81fe2e1bd45f94fd9c06655606a517d181c37fc20a22486c2a4cf08c13ba76": {
+    "seen_at": "2026-12-04T08:59:26.571980+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html|fbc5d4a59fc87a1624f307ecf7bdd1bb349dc745ed64bad9a8f2d42a348972b7": {
+    "seen_at": "2026-12-04T08:59:26.571991+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html|6a8bfa361ce9195252919042b79862a1b734c1868a98b0b90ecc51a4e572a6e1": {
+    "seen_at": "2026-12-04T08:59:26.572031+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal|1efa555f9dd16887495492a5e0e6b4653ec4b10283bb225e434ebbe78eb313e4": {
+    "seen_at": "2026-12-04T08:59:26.572042+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks|8d2c0344ee30a86bb8ac8a76ef3f39fd5e384ee8d482c264970c8618e16d14ee": {
+    "seen_at": "2026-12-04T08:59:26.572045+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt|22cb3441c2ca8d66b581bb08f20414589eab402b2a215077a2a57f7afd0af163": {
+    "seen_at": "2026-12-04T08:59:26.572048+00:00",
+    "source": "securityweek"
   }
 }
