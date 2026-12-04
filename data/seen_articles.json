@@ -7518,5 +7518,77 @@
   "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt|22cb3441c2ca8d66b581bb08f20414589eab402b2a215077a2a57f7afd0af163": {
     "seen_at": "2026-12-04T08:59:26.572048+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers|010308ec6c884abfd6b80b94017e06d56ae73f395c3374b519d130dcfe9dd715": {
+    "seen_at": "2026-12-04T17:49:58.035676+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware|a3c427ab678414fd12f817f5cd0a5766fd336132b29d476cb6220f91414ee285": {
+    "seen_at": "2026-12-04T17:49:58.035695+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft|c7fa31951a4f4b0648ff988b95a54d68ecb880ae1d1400a604fa6fd81cee08c6": {
+    "seen_at": "2026-12-04T17:49:58.035699+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august|826c6bf5cced3099af2a1bedca392d72697d337889cc71c3bd904a05a8003030": {
+    "seen_at": "2026-12-04T17:49:58.035703+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads|cab236e8fb1628d6c5ee0495c57ab3b3f9ac72b36917a88294db33baa769191b": {
+    "seen_at": "2026-12-04T17:49:58.035707+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html|2601bab1a8058075945c31486f7e51a51d67b4a8d5f97b5c023de15cef800d10": {
+    "seen_at": "2026-12-04T17:49:58.035710+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html|231419a2b68720f36cb9baefe60fa8af0293c9b970528744d058b819daed60bd": {
+    "seen_at": "2026-12-04T17:49:58.035714+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html|41b1694be896134fdb34d5c91ec24c764f511d899be524776a0772a4cf691436": {
+    "seen_at": "2026-12-04T17:49:58.035717+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html|97704a20e3ab7819ad0c5d6190b04489e9118a2d6b6953bfae191d29cda2c535": {
+    "seen_at": "2026-12-04T17:49:58.035721+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html|e242375ed6de286826da5e5332a1c3c62c2506729f87e57574e7af3b925e3b15": {
+    "seen_at": "2026-12-04T17:49:58.035723+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html|2a8380a015cd1c722153ab565534e8740631f02b5247cede4830854ac37aaf92": {
+    "seen_at": "2026-12-04T17:49:58.035747+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities|530fe4c0f511e031f0650f2b6db5fbbe5a9459b35fe20c51360c99e578cbb057": {
+    "seen_at": "2026-12-04T17:49:58.035788+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday|f9bbad9209aff7d2b217281873cd57fcff0bf3fec51ab36a3efcf9bd7a064fbe": {
+    "seen_at": "2026-12-04T17:49:58.035792+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack|1be5b010017b8a60b1f9d4e7ac175a987aac643764a370c98b146b9ad01b27c3": {
+    "seen_at": "2026-12-04T17:49:58.035821+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk|de5d44ac440c2961c59efe1c19332f7d354d33d8a344ff50778c0240bbac84a3": {
+    "seen_at": "2026-12-04T17:49:58.035827+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure|701f8d52204175ec081feb039fe848820475f42d6435bf30c690e63b92a7c42c": {
+    "seen_at": "2026-12-04T17:49:58.035832+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban|07ce355083e6b2c0e6a44b28836591d41921ffd3eb14181c17bd3e2824246273": {
+    "seen_at": "2026-12-04T17:49:58.035836+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release|33d290b555620bdbfafa833d7be607981154b8ffb6751315d0d9fa2415d68265": {
+    "seen_at": "2026-12-04T17:49:58.035861+00:00",
+    "source": "rapid7"
   }
 }
