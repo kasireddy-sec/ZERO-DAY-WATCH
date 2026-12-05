@@ -7590,5 +7590,29 @@
   "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release|33d290b555620bdbfafa833d7be607981154b8ffb6751315d0d9fa2415d68265": {
     "seen_at": "2026-12-04T17:49:58.035861+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|db1ab10750e5f0fd9b7f00de1767e4940b390a9f977b6d8914f122cc8cbe242b": {
+    "seen_at": "2026-12-05T00:37:54.625835+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|3125f614993632f52cde0f7424a43c495c09effbb54e4f908651506b24355a64": {
+    "seen_at": "2026-12-05T00:37:54.625851+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|af4e9765b309a5bedd82ce58a2c7a34c790039bc81288da93e2cf69048f5a7c6": {
+    "seen_at": "2026-12-05T00:37:54.625855+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads|818ceb5f89a8cbcd60d03d648940e2344857538c229059bfae08f47e88c20955": {
+    "seen_at": "2026-12-05T00:37:54.625910+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents|ef147bd9c567cfc43dad60eaa3d11e54809ee5005394d66173dbaaa42caa4b47": {
+    "seen_at": "2026-12-05T00:37:54.625913+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings|319cab6bc18dc302a14e318e8374d77e9b777038b4929dfdcf8d2eb96b5516ad": {
+    "seen_at": "2026-12-05T00:37:54.625916+00:00",
+    "source": "bleepingcomputer"
   }
 }
