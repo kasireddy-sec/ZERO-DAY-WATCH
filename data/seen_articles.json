@@ -7622,5 +7622,33 @@
   "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html|06551c5c1a6f177a9d4d9f9c20bb32cf97b8f50ae1f20da0a792415c053b45ff": {
     "seen_at": "2026-12-05T08:46:29.258818+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response|b231adf3472c5871032912920a0b66f38f456ae96a7bd8e5e684fa2610863594": {
+    "seen_at": "2026-12-05T17:44:50.048964+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams|f54c48f686dc1b93c75f61e8c92b1b1b1e1953d0876e1d9f0672116d3f3a5a97": {
+    "seen_at": "2026-12-05T17:44:50.048978+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html|c0e7a93837adad174ebba2b8e0fd41cbc429a83410529d495c1cb303d2b72d82": {
+    "seen_at": "2026-12-05T17:44:50.048989+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html|5c107e8b116bdcd35b1d877820794e93995088adbc4e89862296103771a622cf": {
+    "seen_at": "2026-12-05T17:44:50.048992+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html|8e11d9766b73168bf81ec781c10f987eadf3cff2ecd7a63b0dc731f301b15506": {
+    "seen_at": "2026-12-05T17:44:50.048996+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html|30c44a6c48511b51da2c809c24cc0932ec7b949827729a124709d98f8c0640fd": {
+    "seen_at": "2026-12-05T17:44:50.048999+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html|59f4b447158cadb8bfdb2d312bd7c480edf0be34f048d31151fac0fd251e1d35": {
+    "seen_at": "2026-12-05T17:44:50.049028+00:00",
+    "source": "thehackernews"
   }
 }
