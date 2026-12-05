@@ -7614,5 +7614,13 @@
   "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings|319cab6bc18dc302a14e318e8374d77e9b777038b4929dfdcf8d2eb96b5516ad": {
     "seen_at": "2026-12-05T00:37:54.625916+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html|e26b2373b83fca150477c85c7e74fefd985c509a93eeb828af03779f2c46b66b": {
+    "seen_at": "2026-12-05T08:46:29.258799+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html|06551c5c1a6f177a9d4d9f9c20bb32cf97b8f50ae1f20da0a792415c053b45ff": {
+    "seen_at": "2026-12-05T08:46:29.258818+00:00",
+    "source": "thehackernews"
   }
 }
