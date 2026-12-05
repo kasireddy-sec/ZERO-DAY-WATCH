@@ -7650,5 +7650,25 @@
   "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html|59f4b447158cadb8bfdb2d312bd7c480edf0be34f048d31151fac0fd251e1d35": {
     "seen_at": "2026-12-05T17:44:50.049028+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers|5c076ff440f7b14dcf7e121353c3d0cb4b7cc87dbedf09c9e6c56ccab18086f0": {
+    "seen_at": "2026-12-05T23:49:51.018312+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet|e0d7d445dd5941b827e4a5e17b57446cddcd45fd4b1b4a2eea3a2c69b4d7b439": {
+    "seen_at": "2026-12-05T23:49:51.018332+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html|8a9c3a61ddf0e1a5f248cfbbcc2279a91ce77f6e1003032a9814c3b62dc6a212": {
+    "seen_at": "2026-12-05T23:49:51.018342+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html|d7ea98216237843065ee54e9b63fe58886f9214ee405e296f9c8e1f6989b7507": {
+    "seen_at": "2026-12-05T23:49:51.018346+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead|eff27672faaa1e43b15b500d29c235038f726f9b8207b7d705c9cf22ac001a55": {
+    "seen_at": "2026-12-05T23:49:51.018409+00:00",
+    "source": "securityweek"
   }
 }
