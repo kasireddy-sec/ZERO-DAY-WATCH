@@ -7670,5 +7670,25 @@
   "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead|eff27672faaa1e43b15b500d29c235038f726f9b8207b7d705c9cf22ac001a55": {
     "seen_at": "2026-12-05T23:49:51.018409+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers|8978a8f2c17994f56d732b8eb1e5cbb1109295cd299aad310b8e495b91d73c2b": {
+    "seen_at": "2026-12-06T22:26:49.971333+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers|e570939a09bbbdda0e05b4a6c5bfdf4bf203530c6c1ab3813281808f26ddadd6": {
+    "seen_at": "2026-12-06T22:26:49.971348+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline|15f99d09f7bb0aa5b58e07c05d8050cce84640ea779d7005a761c5764d6e7295": {
+    "seen_at": "2026-12-06T22:26:49.971353+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks|e2edfb82fab9fe540fe96d86b2cfb11697cbb5c94e36a01d422b01a459b56d1d": {
+    "seen_at": "2026-12-06T22:26:49.971356+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data|b8c7d5f883bef2b26b39e79b176a3fb46ffb2d9fbfd930a3d35e0b4de0588c97": {
+    "seen_at": "2026-12-06T22:26:49.971359+00:00",
+    "source": "bleepingcomputer"
   }
 }
