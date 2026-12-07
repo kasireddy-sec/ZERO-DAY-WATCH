@@ -7698,5 +7698,69 @@
   "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline|d32b86ae05a8934fd2ea0a68a2e6faa3cf71e52bccdce98910d635652dc0b605": {
     "seen_at": "2026-12-07T03:44:18.603063+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain|ef32755979d6025c1117be8c969d91c878cc26e8771ef6c7a5f0001b57bb55b8": {
+    "seen_at": "2026-12-07T14:40:32.055844+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information|348d68c4e62d90789c646c9be8199edada27f6e38240ce024dc626988856f216": {
+    "seen_at": "2026-12-07T14:40:32.055863+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability|bdb90ddf321cb857cb52eb29277baf2c57268308dff65a22a1ad72f4a040557c": {
+    "seen_at": "2026-12-07T14:40:32.055868+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks|a04353195293870d027977a54389c5f10437d0c4a51d807f44e4283f282c52b7": {
+    "seen_at": "2026-12-07T14:40:32.055872+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html|4a0f6bdbedb66d55d07d96a6594b1db14aeb4c80db7abd92b6c0237387676ced": {
+    "seen_at": "2026-12-07T14:40:32.055878+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html|5b9c9ec7dc6f537d970f47ba512f00298598c8188972f57cdb10cbcd85a803ca": {
+    "seen_at": "2026-12-07T14:40:32.055882+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html|4d99deacc3df5be2b3b894a7a7520728b12ee1e2239a60f8c56b5a527371f8e4": {
+    "seen_at": "2026-12-07T14:40:32.055885+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html|5287e8de342f19f5dc5ff3675f5b51005cc96d20cf2461c6b08d5d9c9fadff92": {
+    "seen_at": "2026-12-07T14:40:32.055889+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b|ae25663d4b902a0cb7bfed25b46e9760fae968fc21af64262fed800047a5c8d9": {
+    "seen_at": "2026-12-07T14:40:32.055954+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards|c0938bc39deba1d2445b76247f221b365417434fdcd205dddaabdebab22c2d1c": {
+    "seen_at": "2026-12-07T14:40:32.055957+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft|67cadda91ef63356c6e23318c35aa753cda1ceda501cc535f417e956a242aa37": {
+    "seen_at": "2026-12-07T14:40:32.055960+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack|6e9f18fa806420d1e85de07cf0ccbe66326f580b2661b42e2c82e04a28aca3ce": {
+    "seen_at": "2026-12-07T14:40:32.055963+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev|774ba61615808d3f7291c2cdfc469d90941286cfee5ea2a219e1c97a909d5a8a": {
+    "seen_at": "2026-12-07T14:40:32.055967+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks|a36f68c322c521cf4abd26e2a836a3ee02689f7ba110b9354a35bfc2b21dfa19": {
+    "seen_at": "2026-12-07T14:40:32.055970+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256|9142e3447b849c19f0d54b66e2e32c7ab4060da5fa24ce21a201a02660b511ef": {
+    "seen_at": "2026-12-07T14:40:32.055973+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day|11bf9596eb6976cfbe6f8d11f22a37d60866f851c31d83793459aaeefdb9c84b": {
+    "seen_at": "2026-12-07T14:40:32.055976+00:00",
+    "source": "securityweek"
   }
 }
