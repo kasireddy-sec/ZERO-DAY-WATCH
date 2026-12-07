@@ -7690,5 +7690,13 @@
   "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data|b8c7d5f883bef2b26b39e79b176a3fb46ffb2d9fbfd930a3d35e0b4de0588c97": {
     "seen_at": "2026-12-06T22:26:49.971359+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers|445e4311065b04e83a6eda34b504a2c7b942556512791acc533106d92a849bed": {
+    "seen_at": "2026-12-07T03:44:18.603042+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline|d32b86ae05a8934fd2ea0a68a2e6faa3cf71e52bccdce98910d635652dc0b605": {
+    "seen_at": "2026-12-07T03:44:18.603063+00:00",
+    "source": "bleepingcomputer"
   }
 }
