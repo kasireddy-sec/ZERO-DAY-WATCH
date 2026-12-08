@@ -7762,5 +7762,49 @@
   "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day|11bf9596eb6976cfbe6f8d11f22a37d60866f851c31d83793459aaeefdb9c84b": {
     "seen_at": "2026-12-07T14:40:32.055976+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|0a11e20b86a3e839b796f5e27a2ff37257e5577bb8a56ddf97abca942a6fe6c4": {
+    "seen_at": "2026-12-08T03:59:15.504536+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns|959b6784406f454599054c02a9c4453605bafb65a713e6f68717c65f2bbd08b3": {
+    "seen_at": "2026-12-08T03:59:15.504612+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks|2ac9eca70e921bd11c8d57c35ede13149fb1242de2574bf22ffab552c8c9eda7": {
+    "seen_at": "2026-12-08T03:59:15.504616+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach|2e0e34483c2603089d2097037f392e9d78cd15944221df64fbd590417c5d63e8": {
+    "seen_at": "2026-12-08T03:59:15.504619+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production|c5326d7ab49d0bf6926e466f2f568140ddf9341c87adbb21d9949786f34e4b57": {
+    "seen_at": "2026-12-08T03:59:15.504622+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software|155680ffddc466e6189454bdefe77f64f1a957e4944640ddd58ca482701788de": {
+    "seen_at": "2026-12-08T03:59:15.504624+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html|90801c7dd621436575b3b749ffef341c992d3472fd06d5403ea62bcda6e8346d": {
+    "seen_at": "2026-12-08T03:59:15.504627+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html|1586a6bd301a7b131764880f16cc5d8015bbab487949d5ad239f622257b5f956": {
+    "seen_at": "2026-12-08T03:59:15.504629+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html|9c8cec55271860c4fa58a6371af8f554ee448e256e2ed940224b60a4d388df53": {
+    "seen_at": "2026-12-08T03:59:15.504632+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html|e1c40c272dfc33e5f73ee99c9e9b68c9b8b8d3baf1fb82ca678d754239251126": {
+    "seen_at": "2026-12-08T03:59:15.504635+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages|eead5f2ce309c30517a3ac5279c3de237808193caeabc9ba0906c5024b8d486c": {
+    "seen_at": "2026-12-08T03:59:15.504722+00:00",
+    "source": "rapid7"
   }
 }
