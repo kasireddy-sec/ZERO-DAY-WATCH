@@ -7806,5 +7806,89 @@
   "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages|eead5f2ce309c30517a3ac5279c3de237808193caeabc9ba0906c5024b8d486c": {
     "seen_at": "2026-12-08T03:59:15.504722+00:00",
     "source": "rapid7"
+  },
+  "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks|2f1848bf230247835f5335eb5bf72f5669453da06fe18e28b05aafb1b9e83bfa": {
+    "seen_at": "2026-12-08T15:19:58.206555+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday|b501a71bfd10eaad2e2c5f08938e3708fa0f49724ed045c91a66d2a5f8ba839f": {
+    "seen_at": "2026-12-08T15:19:58.206574+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers|318a62f0819e060aa0344bcb35cd2dc2bf4019813e90066166d7087cd3ed4fd1": {
+    "seen_at": "2026-12-08T15:19:58.206579+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach|915c63aef0f992875751c1686e0c2b01631c406121f0cb6437dbf7e011413152": {
+    "seen_at": "2026-12-08T15:19:58.206581+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack|e2a3a9e430751407ec7d411a21f86d0c2430574ff45922414385211a9af04ada": {
+    "seen_at": "2026-12-08T15:19:58.206584+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html|b80150a5f7b59f758bb862efe757f863e4ec942ca8aad48efb435f093b8a5b4e": {
+    "seen_at": "2026-12-08T15:19:58.206587+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html|bc0fb5363b434acf1b6e499e8dbe5e6edb958bae3e23cf2e263e00701fa729d1": {
+    "seen_at": "2026-12-08T15:19:58.206590+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html|ba3263db064c0898e65957fb7ec511cfda7d51e6486c68a0f9d3beb4952f1f67": {
+    "seen_at": "2026-12-08T15:19:58.206593+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html|2ca406a590d32c9b84b0ce8cce6ea2e21995c77579be47fd9ec0506477e15776": {
+    "seen_at": "2026-12-08T15:19:58.206596+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html|e8cee98f800b73574812aa0e686623360b21e1c3deb8f29df310bdfbdee907d1": {
+    "seen_at": "2026-12-08T15:19:58.206599+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html|7708848871d68dbd6a34a8e13a59a6d69cd0f617821d73a79d5a9bb6c4a198a1": {
+    "seen_at": "2026-12-08T15:19:58.206602+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html|ee141d0cd3882d36ee8cf1a0cbc46e752b8abce1459bcb0e5b44af57f68defbc": {
+    "seen_at": "2026-12-08T15:19:58.206606+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html|8fdf081b57d178603b41ee29836c2879da4a22b8c50058b627a1216f98195efd": {
+    "seen_at": "2026-12-08T15:19:58.206611+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html|5aed89cc66d8cd1e70addac9cf176be267654048e81521cb70668034d1758c72": {
+    "seen_at": "2026-12-08T15:19:58.206617+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day|23bbb10f4e51b32866277aa6c3674eb7477ebc31fb074806ee7ce200551fc242": {
+    "seen_at": "2026-12-08T15:19:58.206666+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack|f333eb72e356e53d0549315ea5e5e82eb059074e5cb715476bdc328365e00153": {
+    "seen_at": "2026-12-08T15:19:58.206669+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026|5c8cbedb65b8eb8030f4aae14f112cdcbf5e511880952c90abceac8ccf44ac4d": {
+    "seen_at": "2026-12-08T15:19:58.206672+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack|4c00370dcca5d811b043dd7c06e035c4957ecc6a705368525c365bb08fdd19f2": {
+    "seen_at": "2026-12-08T15:19:58.206675+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability|7566be8448ca3ed57e5751f292f2038d4eae109f917fa5fcb0ed98ab2d41b3c0": {
+    "seen_at": "2026-12-08T15:19:58.206678+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft|4769df1e89ecbd984253de056142af2ad08104196efd8e384d8718d9d617956c": {
+    "seen_at": "2026-12-08T15:19:58.206681+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach|05beded2dd5acdef5aed0162325b81b138ae13c3523bb325fb8ef637d7cb405d": {
+    "seen_at": "2026-12-08T15:19:58.206684+00:00",
+    "source": "securityweek"
   }
 }
