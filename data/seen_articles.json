@@ -7946,5 +7946,89 @@
   "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review|a051f7d0c5a6227f55e5852eeaaac6bb84418e8ce29c55b0371048e843db9057": {
     "seen_at": "2026-12-09T01:24:33.571567+00:00",
     "source": "zdi"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates|f38cafe702cd97f501e69e76928e481b3eef061b3e81cbc84d1c2bbd93a59418": {
+    "seen_at": "2026-12-09T13:15:25.153162+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security|06edece89c1cd0765c4cd7e6d67d5e9b2fb528c8a76b1cb1af2479a4e81f6b13": {
+    "seen_at": "2026-12-09T13:15:25.153183+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw|7f62e3cb37e7c5c047bb2113405a4158bfcf637da876414eba9111f46212ef2c": {
+    "seen_at": "2026-12-09T13:15:25.153187+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates|3d2ecf4e2cd1df5cda0057d73ca6b7902db5f410b7948b32ea8ea822ed38cee2": {
+    "seen_at": "2026-12-09T13:15:25.153189+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks|c1796db1ae0bfc3c88699487efc7980943ea3509fa27b05551c8d42b99cc0680": {
+    "seen_at": "2026-12-09T13:15:25.153192+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html|16d60a62acd11971f4be6623e617c8b786cd5eada14e68905ae90c9f345558fb": {
+    "seen_at": "2026-12-09T13:15:25.153196+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html|bda710b56d035320b3eed04702022d5d1bbb5f608d314ef30d70d827c602e7bd": {
+    "seen_at": "2026-12-09T13:15:25.153199+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html|889cdbd8a30550d0b19bfaa5f1acda08bd8619e2b0dbbf42cf6db2d1a7db085c": {
+    "seen_at": "2026-12-09T13:15:25.153202+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html|b7933e0c65888967f218836a70bf181b81d7d1c0ee2671f5871a30a2f637d256": {
+    "seen_at": "2026-12-09T13:15:25.153205+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html|de22a3bfd241fcb09c11a8bee2018b6041c717b691b837661fb422f9838f3eaf": {
+    "seen_at": "2026-12-09T13:15:25.153208+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html|572f986e518f7f9b243f0381c9eed09f08e998b671dd8c2f4a11c0b67109d408": {
+    "seen_at": "2026-12-09T13:15:25.153211+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html|b19deb6b00a166f2992014e78eed2cc3b9ff5c09e26d138e1ca8b3c9e86bb378": {
+    "seen_at": "2026-12-09T13:15:25.153215+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html|4f36d5b124013dc285549687b8800d42993b56108908d10144ac89d67da8b662": {
+    "seen_at": "2026-12-09T13:15:25.153217+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html|6a3e8c504dcde139997b02b4aef03f06612fe8f42fd464d3107584bc361480da": {
+    "seen_at": "2026-12-09T13:15:25.153221+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html|3790d511156cc0f2468a38de0e838ff2ee4f06b02fdbd4f473de50a3c713013f": {
+    "seen_at": "2026-12-09T13:15:25.153238+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident|32d89b12a9ddd92879979f96df5e659dcf72668c270b3358d59d236644bc4e3a": {
+    "seen_at": "2026-12-09T13:15:25.153283+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure|246c1296e9a53c727045bda079448c341c6f0802d0487f7261df374692288b03": {
+    "seen_at": "2026-12-09T13:15:25.153286+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities|4b1cae47ab2f13e13756c31f3f43a19d8f60647f83b3251e75f46009e7a162c7": {
+    "seen_at": "2026-12-09T13:15:25.153289+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies|523e8b83b2b5d513985241d1af530f2d0d2c2695d8fea42390da0a58e5421de5": {
+    "seen_at": "2026-12-09T13:15:25.153292+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities|9e6c47edbb6b12e5461854d52b7e1f7585e37b476a75102668bc07990e36467d": {
+    "seen_at": "2026-12-09T13:15:25.153295+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework|27581a45e0bccef63faba39748b5c0a56d05005aa849b4abc0fa2f24f3dd6b35": {
+    "seen_at": "2026-12-09T13:15:25.153320+00:00",
+    "source": "rapid7"
   }
 }
