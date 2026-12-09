@@ -7890,5 +7890,61 @@
   "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach|05beded2dd5acdef5aed0162325b81b138ae13c3523bb325fb8ef637d7cb405d": {
     "seen_at": "2026-12-08T15:19:58.206684+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness|55a7700afaa115311dbb2f43ba1c491c766249ee823bd16a7ad10a1f899894c8": {
+    "seen_at": "2026-12-09T01:24:33.571402+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks|be49215d2b01044405c1c5c1c5fc7c06688992a29b4f5f3fb34fea8c36f7c3d4": {
+    "seen_at": "2026-12-09T01:24:33.571422+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders|ac5a2c7a5770107f7b5a817385966da5ed6a86b1a751dfe8d84dd2b6e29eaa7b": {
+    "seen_at": "2026-12-09T01:24:33.571425+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins|ba42f53efb6d2bd1761481e8ff490aad03962300d4e8d65107acac7e17cc4d6e": {
+    "seen_at": "2026-12-09T01:24:33.571429+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update|d7c11fbe4a11d3e4a3ab77213b4534e50738865b37ce6e1b9ae1f7db48b952ef": {
+    "seen_at": "2026-12-09T01:24:33.571432+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html|b49d5946f3323a12abeb8f2de60e30e4787d8f1431102c56a225294d599309ea": {
+    "seen_at": "2026-12-09T01:24:33.571435+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html|fd044b57dd82f34e70b45bebdfeecd903a11c345785d6c55ac48943e96f25a92": {
+    "seen_at": "2026-12-09T01:24:33.571438+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html|c7a55ecf672e8b18fd809b3e029634dfa6c0b7314de8722da13c8418b7b35553": {
+    "seen_at": "2026-12-09T01:24:33.571441+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day|1235039e47224808813269d27b38449840a4903b61e827326f5a956961758b84": {
+    "seen_at": "2026-12-09T01:24:33.571505+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding|a0462e53f859634a3324f99effd62a59d58624ffc04d2fb42bf8c68195bcbb2b": {
+    "seen_at": "2026-12-09T01:24:33.571508+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity|2142c6e305c9b59d28fe3c545a42dad3505bfa719037cc6e1945e336a6a5edb3": {
+    "seen_at": "2026-12-09T01:24:33.571511+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack|920a1b2144eecdee44e44979f0b616e4b141d6cbe5c2b9e5c222b7389232c632": {
+    "seen_at": "2026-12-09T01:24:33.571516+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026|5e46a4b06b1d9bea19cb9b70cae811d0d0014f3d24f12b25e5724d4a95314aec": {
+    "seen_at": "2026-12-09T01:24:33.571537+00:00",
+    "source": "rapid7"
+  },
+  "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review|a051f7d0c5a6227f55e5852eeaaac6bb84418e8ce29c55b0371048e843db9057": {
+    "seen_at": "2026-12-09T01:24:33.571567+00:00",
+    "source": "zdi"
   }
 }
