@@ -8030,5 +8030,149 @@
   "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework|27581a45e0bccef63faba39748b5c0a56d05005aa849b4abc0fa2f24f3dd6b35": {
     "seen_at": "2026-12-09T13:15:25.153320+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|ddc215e9997019006925aad32db9f38fc5dacb97c2f41d47bd841a0d55c7fc29": {
+    "seen_at": "2026-12-10T04:25:47.661387+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|16d96e82b2dbc72d960171ece4175a2e715c2ad4fced05c7327b2a3a9c9a20b5": {
+    "seen_at": "2026-12-10T04:25:47.661401+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|6b2d8ae2792f60ee05362b7ec59da1afb9e8757f8638dabb9a01d4ad0fa8005d": {
+    "seen_at": "2026-12-10T04:25:47.661405+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|0846fcb34e5bbfbe1076d51c289df8c35ede6744f1f54058ec59bd989ce0444c": {
+    "seen_at": "2026-12-10T04:25:47.661407+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|58bcfa81431b6a37c1283f81609e5df19e90177f1f2d207c00cc438fa7bdc86f": {
+    "seen_at": "2026-12-10T04:25:47.661409+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|d8651403d3918fa5e6465ff3ee6d030c5b0782cc69c2e6e9bb129b534099d172": {
+    "seen_at": "2026-12-10T04:25:47.661412+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|591dd54b7eaf85740231ae5e8f9a5fd6deb5ad76446415f6e39f3ee5dc3e476e": {
+    "seen_at": "2026-12-10T04:25:47.661414+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services|c8b537f22ccc4ec1c66dd5186b62772aeb336683fd635b1f3fde8e68d53f864c": {
+    "seen_at": "2026-12-10T04:25:47.661457+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks|42502ea20f3a2df5e87800bdfbc6b8b9c1e5dfd08264f3909c08791211fce5ba": {
+    "seen_at": "2026-12-10T04:25:47.661459+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data|4f63bc35cdf3c07eb21667d809d44c26eb4e18f28c298072b16a33c445730902": {
+    "seen_at": "2026-12-10T04:25:47.661462+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce|ad56d5d5185b4cb04f5580e8e0df91765667a71154f95297b9a9a17318337731": {
+    "seen_at": "2026-12-10T04:25:47.661464+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security|2de30ae76915f5ab0e7f427e1642adf0c3deaa7a42b49f4b02a8742631e8cb9b": {
+    "seen_at": "2026-12-10T04:25:47.661466+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html|894724984249b0b0249953a37712b2f631dd01c210ff9980e7a4e2bdea241c56": {
+    "seen_at": "2026-12-10T04:25:47.661468+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html|4aedd79966253f39898196f58e7efb3bf6204f86e5b748215b9c0eff0a29a4a5": {
+    "seen_at": "2026-12-10T04:25:47.661470+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html|81ec1ddb9ef0ee215d6bb8c9bca41818b4ef634bbd03dcd40ec7a7b53890ea49": {
+    "seen_at": "2026-12-10T04:25:47.661472+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html|77b015154d462f5b410a223475483bc59e653994e3f8f49888613dbc8895d5d7": {
+    "seen_at": "2026-12-10T04:25:47.661477+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html|6207d66fd657ba3100a9b9371c97771a4071b597f193a3fbf7a318c6ba48a53f": {
+    "seen_at": "2026-12-10T04:25:47.661483+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html|674bcde92f955df06bb4b3f541b44043a213aee1248d9f73addd12c4d4bb3a6b": {
+    "seen_at": "2026-12-10T04:25:47.661489+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity|25d79196b8d4d2cc1171392c138f1555eadf10040c4e746fa12317d700db3b05": {
+    "seen_at": "2026-12-10T04:25:47.661526+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light|0b89f884c02b22670058e2a25ff5479f2c882d20d444c7ad77dcda7f46e817dd": {
+    "seen_at": "2026-12-10T04:25:47.661529+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people|3539ef102ce93f6aaf40c5e98038fdf570ae89133c5f6986d0d3ccc417e6ae72": {
+    "seen_at": "2026-12-10T04:25:47.661531+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year|a9161a5e8fb4768240f955445896e1e7f5ba558178f012d2d313e11b47ee77e1": {
+    "seen_at": "2026-12-10T04:25:47.661533+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework|8213189569291145a6503372137359a92e7bbd64015acd563d7dae04225672ef": {
+    "seen_at": "2026-12-10T04:25:47.661553+00:00",
+    "source": "rapid7"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0335|da419a9b97fd3660f90fad3023b0f082d48177c44b35e10684c1cc0c02597871": {
+    "seen_at": "2026-12-10T04:25:47.661595+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0334|98aa8d6cf28e7c43401e96ad019fe463ec402e56430659dbf062dc8f4afc4778": {
+    "seen_at": "2026-12-10T04:25:47.661596+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0342|f599ace6e652c83e401e7c2f119cf3a310b631590d1a774c3f250515766c9816": {
+    "seen_at": "2026-12-10T04:25:47.661598+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0336|cb5257f7608b523cd1314975a9a3638fcc7b2e5e56c0dc82e496640577dfc308": {
+    "seen_at": "2026-12-10T04:25:47.661600+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/PAN-SA-2026-0016|e2301586781880388005518215e9714e7987cb04377bd6446e7105d938fc7f92": {
+    "seen_at": "2026-12-10T04:25:47.661602+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0337|d7b83a9367bba3e710ddb6bc9fe7e4f7f7a2667a650eb7d6820022b4ce328ba5": {
+    "seen_at": "2026-12-10T04:25:47.661604+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0333|137b52dd2e16f876bc36c0b64e591282f0e5a28be47d85b5e938ca45d57e61e8": {
+    "seen_at": "2026-12-10T04:25:47.661605+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0339|c05ad464a5fc386a42624c6d1d83605ed4c3b465f781cb44cde296dc1f527e67": {
+    "seen_at": "2026-12-10T04:25:47.661607+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0341|9e952b183d30947bbbd3c6eff6390963b29b0a0174fe1ba4ca5c09e28c0ac364": {
+    "seen_at": "2026-12-10T04:25:47.661609+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0343|08f4fa0cb5b8194c8d6151246f3b0c48379370d88d4763a54aead36ba02ad569": {
+    "seen_at": "2026-12-10T04:25:47.661611+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0340|6ea3976f69d3531d3c10f7aad1cc1f72d6ddaeb8c12609077311a83fd15a6680": {
+    "seen_at": "2026-12-10T04:25:47.661612+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0332|cb31b766d20665c1f4db20f39f568cf83f57b9f668131d0c8cc15ef254088eed": {
+    "seen_at": "2026-12-10T04:25:47.661614+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0338|d6afaf125ce37a1fa374d274e2333b64a51a54558d409460c9033195ddda10f9": {
+    "seen_at": "2026-12-10T04:25:47.661616+00:00",
+    "source": "palo_alto"
   }
 }
