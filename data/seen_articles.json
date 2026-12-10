@@ -8174,5 +8174,169 @@
   "https://security.paloaltonetworks.com/CVE-2026-0338|d6afaf125ce37a1fa374d274e2333b64a51a54558d409460c9033195ddda10f9": {
     "seen_at": "2026-12-10T04:25:47.661616+00:00",
     "source": "palo_alto"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|7ea3aa268e1098bc0477ebcf6b66c371bfeba263c7401c6516ec2ac4ed28369d": {
+    "seen_at": "2026-12-10T20:00:42.017685+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|15571b042cc06bf802a7dd91ee60ea450d1b5f09ffa397f339a995c846e79219": {
+    "seen_at": "2026-12-10T20:00:42.017702+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|9d04bda548a97208ea4a616045c795226cf804786cf74819d5fd83d32be70010": {
+    "seen_at": "2026-12-10T20:00:42.017705+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|54d712b3b795f6269e9936a614bd2719a9fd51c05059c0517a112442b192b52b": {
+    "seen_at": "2026-12-10T20:00:42.017712+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people|bae58537af603036e4b9a7609828ba442aadc63a04b035adff6c63cf084e28f6": {
+    "seen_at": "2026-12-10T20:00:42.017763+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection|a1a9922515e0d86d5de98611c7eecde36b835d8f6a47a3484e8297709240d22b": {
+    "seen_at": "2026-12-10T20:00:42.017767+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks|a8b6fced11236bcc9b88f0aab5029eb1e745e7ef162a560d7b914deea3d689d0": {
+    "seen_at": "2026-12-10T20:00:42.017770+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data|69bf202db53a74df172e4017590445a929363aafd483860a6080f3dd96463750": {
+    "seen_at": "2026-12-10T20:00:42.017773+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix|0de3f702d847ad1edde609b73fd5873468a52d0af178084187fb132ed7ed8f15": {
+    "seen_at": "2026-12-10T20:00:42.017776+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html|ee5d61471cb1307add396b123a5f4a4cb1e00ef18d1b8d0a1c19aed7bbf51e4b": {
+    "seen_at": "2026-12-10T20:00:42.017779+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html|c81c26f2c4c3ba2e8109b975d0628957441ed411090509e5af6761e24ebfe142": {
+    "seen_at": "2026-12-10T20:00:42.017783+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html|eea5056530b2e42be128b6b501b0bfa5c7f7f4673226cf7da9f4bc5a405be055": {
+    "seen_at": "2026-12-10T20:00:42.017786+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html|711233de21e392bc36c82d23dbedc60da6f31525151bb35bab568b5aaaf978ed": {
+    "seen_at": "2026-12-10T20:00:42.017790+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html|4e160f43dfe562ac10212a5b89cefeca708089784042c7addc4fae4021e1a3e6": {
+    "seen_at": "2026-12-10T20:00:42.017792+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html|2c9f6db00d071ac38d5d792533bd3b8ee3b65698b5bce0737c41e869e9b9cb4f": {
+    "seen_at": "2026-12-10T20:00:42.017796+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html|cb345288fff7100d9ed27d0d6a2f1fd6c3f03bfe8f9180f4a3582e45cf317f12": {
+    "seen_at": "2026-12-10T20:00:42.017799+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html|ad18ad07de32462902d2ca0e2e74f4a3a20563bbb7466ae00080647e7cf2781b": {
+    "seen_at": "2026-12-10T20:00:42.017801+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html|a1993425bd6e63ff72f30bdcb6552c456e389652ac2ffc4842ea086287379602": {
+    "seen_at": "2026-12-10T20:00:42.017804+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html|14134984f10a7ce75825d194ec107c043ff9e4fc4cf50645d674e2226e7b4577": {
+    "seen_at": "2026-12-10T20:00:42.017807+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html|ef94b2562a520e63a5217369c41c17beb89df8772a6c46fe803517102ac9f015": {
+    "seen_at": "2026-12-10T20:00:42.017810+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html|8018c4518a19fe916823f7525848a7d624f15f9c3c3dabce1262a7ff6af61d34": {
+    "seen_at": "2026-12-10T20:00:42.017814+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html|a4607f538cf7832306e2ca79878f02f22ea2254230af4c87ae446d15c8872354": {
+    "seen_at": "2026-12-10T20:00:42.017817+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html|3c4e2cbe7ac0a088e651809a7d0d9f49b788d4ef041deabe527279f487c2561a": {
+    "seen_at": "2026-12-10T20:00:42.017821+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html|f2ee8c09ac11d6dc78e400d5d03dc8bfe98790bc8a779c15c0c8d8e7baac01c0": {
+    "seen_at": "2026-12-10T20:00:42.017827+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html|c6503f3bfc0ee92f88c10a76a6f34864cbfd5f7a34b80748edc1518f3622c5fe": {
+    "seen_at": "2026-12-10T20:00:42.017838+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html|cd4f303f3e1e7247cd3b01e7e21a3b9caf56d39181f6d0d5aecf154336fdbbda": {
+    "seen_at": "2026-12-10T20:00:42.017850+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges|2b2375b92e010040e1d5722d3ffad463a2d5a4b03910b132b3ce9cbb6d8fc62c": {
+    "seen_at": "2026-12-10T20:00:42.017873+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev|ef413c169c37816ba540a46fc9bd45889b72e328fa985f0ae2563582dc1564ed": {
+    "seen_at": "2026-12-10T20:00:42.017876+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data|3716e93e98d18c12e39e5caf6f1c6ce8c033d385ef380b025c83c586af7abcdf": {
+    "seen_at": "2026-12-10T20:00:42.017879+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says|70496cacdd99c2edf76f421fba0802e3ced19290b332f9079e072ff9297c9d40": {
+    "seen_at": "2026-12-10T20:00:42.017881+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs|033b10105522b18e0fb0d844a2f63b219bafe582f18903fb4733d445e256a839": {
+    "seen_at": "2026-12-10T20:00:42.017884+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability|3fb425e6c9b5cab03f50b89d5ed7d73a4a10da8ca0841d4453c5de8a2f8a5b72": {
+    "seen_at": "2026-12-10T20:00:42.017887+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control|207fdf216c440d3d737c26179946a12e1ee63426b67ca558a48e6b66a3513f10": {
+    "seen_at": "2026-12-10T20:00:42.017891+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities|b51603ed18a0085111a85c38c7f3f7a711d98c6f2fb429ada4c81a48e872819d": {
+    "seen_at": "2026-12-10T20:00:42.017893+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform|23a3bbb237b36bb0c170db2b0d7ff7c50a4bfca58202e17dd129b91f6e9009cd": {
+    "seen_at": "2026-12-10T20:00:42.017896+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability|ab8c78cc33859feb29dd80af90f3dac88e573585dfdb56c9e5377ec473a42980": {
+    "seen_at": "2026-12-10T20:00:42.017899+00:00",
+    "source": "securityweek"
+  },
+  "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html|05e831ffbe17a23e862b21a503155e24b60812b066b21b99b957f73d7e4b2bb9": {
+    "seen_at": "2026-12-10T20:00:42.017902+00:00",
+    "source": "google_project_zero"
+  },
+  "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams|065ce07ed14e445df5d598d91c25bd01019f01f01bdace741f4fe0e71791beca": {
+    "seen_at": "2026-12-10T20:00:42.017916+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools|37458f5b86cc01b9f4f930234f9b9534b1a6a75bf43532a738e92f2de267ffd0": {
+    "seen_at": "2026-12-10T20:00:42.017918+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3|7476f78d137e1b3ba32f2b1ecaf5f4e5eb5c375a5b5eaf66eabd9341d8fe8428": {
+    "seen_at": "2026-12-10T20:00:42.017922+00:00",
+    "source": "rapid7"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0342|f17b6a84addfed76a3c218a8c88dd586c3b648bc5578252392af26814f312501": {
+    "seen_at": "2026-12-10T20:00:42.018002+00:00",
+    "source": "palo_alto"
   }
 }
