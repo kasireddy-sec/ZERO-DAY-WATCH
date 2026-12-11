@@ -8338,5 +8338,73 @@
   "https://security.paloaltonetworks.com/CVE-2026-0342|f17b6a84addfed76a3c218a8c88dd586c3b648bc5578252392af26814f312501": {
     "seen_at": "2026-12-10T20:00:42.018002+00:00",
     "source": "palo_alto"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|27055c8de7e5d75549228d06054e0111260da1b85c890b9dce5085001d8e4c0e": {
+    "seen_at": "2026-12-11T10:07:53.165667+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days|04b56d4f9a34c31c19f0e39454f3cd9887a97abd8ea3d26e949c4b10ceaa8d23": {
+    "seen_at": "2026-12-11T10:07:53.165742+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates|e5ca932b589acc361e047325c91aecb1087167edb6c9f3eb4885e4fb58c593f9": {
+    "seen_at": "2026-12-11T10:07:53.165746+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon|ea5a080654fb5cf45fb84fdb76f5e933fd7281de0943519066dc5fca3bb45e93": {
+    "seen_at": "2026-12-11T10:07:53.165749+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls|647490a7dcb0a267dc9cbca04f7570655d5aa9514e1f545174eb1b28a0917f77": {
+    "seen_at": "2026-12-11T10:07:53.165752+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks|d13441aeef748163de2b5c2a04f112dd9f1f15b21dedea21af0134e92225ca35": {
+    "seen_at": "2026-12-11T10:07:53.165755+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html|927d125b1bf17504fd30be4e05f1ea708105618df7aa4b5ec263ee75c71b1d83": {
+    "seen_at": "2026-12-11T10:07:53.165758+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html|6937f10921b905b02b450dff3d4f0165ee8e0eb1cc184dcf5fc140f946f9f435": {
+    "seen_at": "2026-12-11T10:07:53.165761+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html|7654787f32f9cbb02752f829e1d76a5a253cb46239b29b15b76c6f27b2796d75": {
+    "seen_at": "2026-12-11T10:07:53.165763+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html|4a1e6c833090efcf435520c8f7fc1b6e4c064b973983b92be9cb6211e5bf5f21": {
+    "seen_at": "2026-12-11T10:07:53.165766+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html|fe37e4bbac8e52fcfc51f2cca391784ce1f619185890cf7952cd9a456302b427": {
+    "seen_at": "2026-12-11T10:07:53.165769+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html|2ff24d6f0aec60837188a33040d0e727e44e982bb7755f79ca1962490b38bcca": {
+    "seen_at": "2026-12-11T10:07:53.165780+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route|2f80480440246f535376ab88909301af76cd90aa184d5fcfee81b24c12d087d2": {
+    "seen_at": "2026-12-11T10:07:53.165838+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw|68f00e3534e68efff265d03bddf98a723cafc698d9f58afd44940fdabb00c8c0": {
+    "seen_at": "2026-12-11T10:07:53.165840+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says|74ea87ee44d6010b0c192ce659db86e3a10ced7955b5656eae71d696557b0777": {
+    "seen_at": "2026-12-11T10:07:53.165843+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework|f61e2edf5a23896de6f806cd4ee8213f61d1af9e262703b5daba3ea9272e81a2": {
+    "seen_at": "2026-12-11T10:07:53.165872+00:00",
+    "source": "rapid7"
+  },
+  "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review|26ca7f057cb8e967fbada19be1d6116c75ae002c77b2af769281bfcbc9e4ea99": {
+    "seen_at": "2026-12-11T10:07:53.165895+00:00",
+    "source": "zdi"
   }
 }
