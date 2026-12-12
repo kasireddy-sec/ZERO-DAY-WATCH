@@ -8406,5 +8406,217 @@
   "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review|26ca7f057cb8e967fbada19be1d6116c75ae002c77b2af769281bfcbc9e4ea99": {
     "seen_at": "2026-12-11T10:07:53.165895+00:00",
     "source": "zdi"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|6a2568e38a0385c0f3fa1ca5927f8aa7187a4e3e33b57b84e1af35840fba8736": {
+    "seen_at": "2026-12-12T03:36:59.119693+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog|e509cbbbbaabaf584bcd360c0b100bda13f2065bbaffc785a48b472ad4f97e71": {
+    "seen_at": "2026-12-12T03:36:59.119765+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog|470426f468552ea87b0d2d59807f5e57692de387fbed2c6d3c1f6ecbe0b796ec": {
+    "seen_at": "2026-12-12T03:36:59.119770+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06|49c8b9f2b0972aac5a9f7719108be1a6ba76c1459855f43d7a52ac642b7a46a9": {
+    "seen_at": "2026-12-12T03:36:59.119773+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05|9186986b20e84b6a55a0caf99222d1c28a76f5ce5b1c56b636f1b08d6b05766e": {
+    "seen_at": "2026-12-12T03:36:59.119777+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01|eae94eb821db7557f78621ec105055c46e883f06072664ae5ee1e41387a13b38": {
+    "seen_at": "2026-12-12T03:36:59.119780+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03|76be82052636b2f2918712dda1988be7e10b8d0c2f59fd8386f53e4b1d748d2a": {
+    "seen_at": "2026-12-12T03:36:59.119783+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04|e6236019d1796c866e99ee3d9ff3d908240d075a203f8217cbeca301c50d3de1": {
+    "seen_at": "2026-12-12T03:36:59.119786+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02|5053b5d8fd66ad4abf26f749cfa7550461e910c2b34e9e567a9a2fa2afb28d23": {
+    "seen_at": "2026-12-12T03:36:59.119789+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01|dedf1b239472841a20d0345e884e6f06c9a058a0ab1496ec64dfd9a7188547d2": {
+    "seen_at": "2026-12-12T03:36:59.119793+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching|7514f5c08fcdad0a8e901c792ee2d0e949ef8a1f95c6fc03083f91e1670c237b": {
+    "seen_at": "2026-12-12T03:36:59.119796+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog|988f747bc7b2e914283ee164f036095be6e1208d657da075173dfce20827d633": {
+    "seen_at": "2026-12-12T03:36:59.119799+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04|6a9e28517e92f968b6f7402c7c8c7ca44ed41237420dab679ed190150f9d8751": {
+    "seen_at": "2026-12-12T03:36:59.119802+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02|452d7755a6111dfc92e50e19b2570148e040b1758ecbd0fc130946661a33700a": {
+    "seen_at": "2026-12-12T03:36:59.119805+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07|feb10b2c49fb5f2ec18b65179b0e56f62e2269f9ddd3e9924fb473819124438b": {
+    "seen_at": "2026-12-12T03:36:59.119808+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03|62339f9494ec3d5ae42e5b2979ba096a27365f60d18aa69a7e6e0d503190a448": {
+    "seen_at": "2026-12-12T03:36:59.119812+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08|34ab99a0f3b28b11f7a71af9b259fd0aa2b612f8390370477f14378960ca3a8d": {
+    "seen_at": "2026-12-12T03:36:59.119815+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01|5bf58343b995438d577b14267cfe34ed7d6e17d281be25fc8ad0a5dfe754df09": {
+    "seen_at": "2026-12-12T03:36:59.119818+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05|005b41bdacba2bf799d69d3d53023596ef05699e7d2d87c44c4f666f7394efec": {
+    "seen_at": "2026-12-12T03:36:59.119822+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09|255d5d498ea3a33b05e28fd7c64d9a6401ee566922f6f5f567274d5d2c6fc1fa": {
+    "seen_at": "2026-12-12T03:36:59.119825+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06|4b1280b0fa2cefeb5c1af6901916672821d8969720a5f24f378c59e8e26aaa00": {
+    "seen_at": "2026-12-12T03:36:59.119828+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog|4081249ee148635e0c0ad30e5caa6cb6f16224ea8dfa7ae237798b38b226ec0f": {
+    "seen_at": "2026-12-12T03:36:59.119832+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog|f3a3dacb9703d93af6b053fff6e2f12d590961bb9347f9bac2b52d2619f65af6": {
+    "seen_at": "2026-12-12T03:36:59.119835+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog|fb9a1ec05d7cab9b98c996658dd5081be699d6ccbfa25c30a82b9bd2b9f26d4b": {
+    "seen_at": "2026-12-12T03:36:59.119838+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide|432cee9a0ffccb37597db9d80c873ed93664b2de34df2181b0bae670253d314b": {
+    "seen_at": "2026-12-12T03:36:59.119841+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02|f771561e5198017b17674b6509d69a0f8c90c6442f4a368fa6f4c917afca4db2": {
+    "seen_at": "2026-12-12T03:36:59.119844+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01|a9c8a9dbef07e332a7724ee93291b7d1acccd26b49b6b983a6a1cf8bfe9e6955": {
+    "seen_at": "2026-12-12T03:36:59.119847+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01|659e6f1f4638e16e1a90f8aff1ad283cbdf98b4ad2b2ba7dce852045a0ddca74": {
+    "seen_at": "2026-12-12T03:36:59.119850+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog|a06933a8a5f1e82031187d8b0845e5922c3a849ff3da337928afe96696890760": {
+    "seen_at": "2026-12-12T03:36:59.119854+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks|dc6abfa0bc4d0a0f7000b436946b21abc4401cff2373cb6138ed35ff1e15953d": {
+    "seen_at": "2026-12-12T03:36:59.119857+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers|7f2a0a07e554c73b4f10217a92f3b5bb6938932910b46bc125682c38d62e1dd2": {
+    "seen_at": "2026-12-12T03:36:59.119861+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days|f7e1b9f4b495067cf1cadf92741db17f6149f6002ad4eccc29753f15a29bb10a": {
+    "seen_at": "2026-12-12T03:36:59.119864+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack|fe7a10eb2e988386282cc9fe22af2190338304f88b3fee286293828c85178208": {
+    "seen_at": "2026-12-12T03:36:59.119867+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution|890954fc12575236d0fa6c071a83359a1fe6beb4353adee368993f7e03e8f560": {
+    "seen_at": "2026-12-12T03:36:59.119870+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw|1622d118b333f45d70eca3ee222fc9a5db51267ddb9d958d4067bcdde08dc29d": {
+    "seen_at": "2026-12-12T03:36:59.119873+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html|e2ab6847419e84b26f38a49ca20a2fbd5c07eec81d4dfe19b2bbea50091fb146": {
+    "seen_at": "2026-12-12T03:36:59.119877+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html|170323875814a04504c4ce178cb7b29e13ad9e690d867759fb3302f1bd7a7e4d": {
+    "seen_at": "2026-12-12T03:36:59.119880+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html|b86c2f1ee77a2cf503071cd52e766c80ff008f295cd384568394ef38964aa35b": {
+    "seen_at": "2026-12-12T03:36:59.119882+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html|3973ce9bf6f5053955f0dc930ec2db414057f19c205061788f9016c0661d9b1d": {
+    "seen_at": "2026-12-12T03:36:59.119886+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html|65e96aee1a9856706a61e9993af657310ebbbc51c6f037672a692cbf8849cebc": {
+    "seen_at": "2026-12-12T03:36:59.119889+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html|7dbdd2f5d96fa1c14bf00fd04f1734cdb0fb11e651457afc903973985307d5ad": {
+    "seen_at": "2026-12-12T03:36:59.119907+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban|7cd979b5eb529fe5c1ec064d58bbf8d718bf150c68c70076862da0b90481285a": {
+    "seen_at": "2026-12-12T03:36:59.119949+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time|918e9cde5c9956a239df43cf057490146eedff653f398be1e8de34cd8fbc23a5": {
+    "seen_at": "2026-12-12T03:36:59.119953+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption|128f56ee38991ddfa94843a4356d5b5e879069a1712b29b877800372c6d03842": {
+    "seen_at": "2026-12-12T03:36:59.119957+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack|74a05917172ff5d5754cefee55ec7052e95ebc18c425349aaf4fcb632005f8fd": {
+    "seen_at": "2026-12-12T03:36:59.119960+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure|a579fb74e899f0362d6429ea75f778b1cfbea0d838b13a77b16b54b1623be826": {
+    "seen_at": "2026-12-12T03:36:59.119964+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people|4edcbfacd88c4623c157a20f3c1acbdc8c88481a16eebd6eecded7a056a8f79b": {
+    "seen_at": "2026-12-12T03:36:59.119967+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability|18a9fd5abd0ed55d3af1646b0c099f3aeafa0e2dc0cdbc1d15331bb772794a08": {
+    "seen_at": "2026-12-12T03:36:59.119970+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero|adf512ecceb8a27e2252260842b7b8155c5855462a92cc889f41cc06b5e12237": {
+    "seen_at": "2026-12-12T03:36:59.119988+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure|fb970ae5ae4d138572e052bd5ceb6101c2b94a2cf5dd489b7eb7087726e15d35": {
+    "seen_at": "2026-12-12T03:36:59.119991+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you|8d146aa3419653bf93899103fdd3beacb33ce13c45e4f1e945265e6d7c634405": {
+    "seen_at": "2026-12-12T03:36:59.119994+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework|244e7805f8c638e7465beea4c18dfc7ce961dbef9110dbe1638558f9250df841": {
+    "seen_at": "2026-12-12T03:36:59.120001+00:00",
+    "source": "rapid7"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0342|35299b5006b12435a9ad436fddd61562e17a16f17bb280c758e2561d9010fd8b": {
+    "seen_at": "2026-12-12T03:36:59.120042+00:00",
+    "source": "palo_alto"
   }
 }
