@@ -8618,5 +8618,45 @@
   "https://security.paloaltonetworks.com/CVE-2026-0342|35299b5006b12435a9ad436fddd61562e17a16f17bb280c758e2561d9010fd8b": {
     "seen_at": "2026-12-12T03:36:59.120042+00:00",
     "source": "palo_alto"
+  },
+  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities|eb02a029daa31f0865016c9541a2e0fd87496195e27e3d46ad0de5921aa1c252": {
+    "seen_at": "2026-12-12T19:16:54.915570+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout|e820624aad7b2e4f751ce4eb4b711e79cb6afa2ccadc7021aea0a4f1cd40a41d": {
+    "seen_at": "2026-12-12T19:16:54.915586+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime|945c9235281507accde3300cac54c9f57983582c9d5d60ea6de5bcb76ba73715": {
+    "seen_at": "2026-12-12T19:16:54.915589+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html|f38b800336d8cf5f7291803b713474bf2692260cbc44ec20739f01f38cbf6051": {
+    "seen_at": "2026-12-12T19:16:54.915595+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html|eeef336a3ca58b756b8f1a4b328f2b5472cef94e54fb532c7329cd30d80d8525": {
+    "seen_at": "2026-12-12T19:16:54.915598+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html|d04e8eecc5a336bebec93e1b07cfc1fb787a65e7d9df7ab3999c877e95a33b7a": {
+    "seen_at": "2026-12-12T19:16:54.915600+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html|ed40a9f0c6d0b47d1487419147a90683ed2c83d8a455f3271a08e105fdbec417": {
+    "seen_at": "2026-12-12T19:16:54.915603+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html|2f6576c48333b8ee6138205be2dd7f2c581a0ddd7a26af49cecbc36e26fb5002": {
+    "seen_at": "2026-12-12T19:16:54.915606+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html|33be9f283f31c93e1ab942d4792ab1be77422ae29524aae4c1ec6d5b89045db6": {
+    "seen_at": "2026-12-12T19:16:54.915613+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million|a7a7f46db7d0aaf4e35aa000e5cac202a24641d521ae66824848ff13d39a2355": {
+    "seen_at": "2026-12-12T19:16:54.915671+00:00",
+    "source": "securityweek"
   }
 }
