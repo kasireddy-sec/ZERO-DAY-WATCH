@@ -8658,5 +8658,9 @@
   "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million|a7a7f46db7d0aaf4e35aa000e5cac202a24641d521ae66824848ff13d39a2355": {
     "seen_at": "2026-12-12T19:16:54.915671+00:00",
     "source": "securityweek"
+  },
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html|4875582c6dbb79e5d5dc37ca15b7b66f56d9f417e4990a0b5a9e28fd05d375da": {
+    "seen_at": "2026-12-13T08:05:23.397677+00:00",
+    "source": "thehackernews"
   }
 }
