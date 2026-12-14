@@ -8666,5 +8666,77 @@
   "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2|03f5cabaf415812b57b0c7431de0a4b180f95d00f02971a0020e27a31405cace": {
     "seen_at": "2026-12-14T00:00:13.307209+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month|dd94fa03d3b37a62242d0a0af0943786e82aa69294709b84d1cd304938d2efca": {
+    "seen_at": "2026-12-14T13:47:47.647007+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs|657103657f53cfd1ee1c816c50bf2938d0090f05d7ecd6ccf1f6657fbb7b5e70": {
+    "seen_at": "2026-12-14T13:47:47.647022+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info|ee882ad646bab0ca0ff7874bdac4253582b537353dae8d73a9258f8cbad11859": {
+    "seen_at": "2026-12-14T13:47:47.647026+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues|2680f73f474e817f9036aca6a14761d130f8efa97aaadf070764ba0cab23f27e": {
+    "seen_at": "2026-12-14T13:47:47.647029+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html|5becb63568bd0f5377a6e3c48027eddc7547282049f3e9a162b3f3735628e2e0": {
+    "seen_at": "2026-12-14T13:47:47.647032+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html|8af6e0d429a9b8600ee3d4c0ce2bb877094ea8896da443fca7a9c136559c4155": {
+    "seen_at": "2026-12-14T13:47:47.647035+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html|4e5cb18550ea5696a06f2d7f27148d87859251b48448d5e25cb7887d4fb87636": {
+    "seen_at": "2026-12-14T13:47:47.647037+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html|3b1a383a8164cbaf489ef04030804e6ed816c3a94ed8a26e60fa0c0163b6529a": {
+    "seen_at": "2026-12-14T13:47:47.647040+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html|dfc41c76f889eab5f3f931a6150a20f632c6e58174bd3b45521b95b876ccdf93": {
+    "seen_at": "2026-12-14T13:47:47.647067+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html|1ce811fd8525bcc9039b3b1cab1515b638bb9522d6d681f38c2f5aa1ed96023f": {
+    "seen_at": "2026-12-14T13:47:47.647070+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication|013a6637d6d11f4a87184cbb46150b59e9d06c2f0c73b87d355547313bd0d122": {
+    "seen_at": "2026-12-14T13:47:47.647117+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks|7d7da7574db978c3ec3272a9bed6e6a0c85592f377db7fc1cf4f9383c43ebf9f": {
+    "seen_at": "2026-12-14T13:47:47.647120+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people|0a818114e863e1c4f21adfb34ea4df4da5bdc0d00088444eeb188378327b45d9": {
+    "seen_at": "2026-12-14T13:47:47.647122+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach|cdd81f2dd0da701152f6ca63132353f4429856329c6e001bfb70b9bec060bc17": {
+    "seen_at": "2026-12-14T13:47:47.647125+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks|bd0a34c7bce86fd02980912003fd99f50faf9335117beb479172ae11d7224d3c": {
+    "seen_at": "2026-12-14T13:47:47.647127+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states|8180f6e44951204192ff0864420e8c329fc0e6f1ae3eef0681f47db9b5dfdb50": {
+    "seen_at": "2026-12-14T13:47:47.647130+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches|8c69318ee459a25522d6a5a627e6881169f5cb00e4f89ec92124b560f5f1d58c": {
+    "seen_at": "2026-12-14T13:47:47.647132+00:00",
+    "source": "securityweek"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0342|886e7bccdc1159cd6f8f34f77fc4ce4031ca8c7b2277460b8f6a43104da8314a": {
+    "seen_at": "2026-12-14T13:47:47.647189+00:00",
+    "source": "palo_alto"
   }
 }
