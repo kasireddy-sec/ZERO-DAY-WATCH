@@ -8662,5 +8662,9 @@
   "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html|4875582c6dbb79e5d5dc37ca15b7b66f56d9f417e4990a0b5a9e28fd05d375da": {
     "seen_at": "2026-12-13T08:05:23.397677+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2|03f5cabaf415812b57b0c7431de0a4b180f95d00f02971a0020e27a31405cace": {
+    "seen_at": "2026-12-14T00:00:13.307209+00:00",
+    "source": "bleepingcomputer"
   }
 }
