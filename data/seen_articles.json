@@ -8738,5 +8738,89 @@
   "https://security.paloaltonetworks.com/CVE-2026-0342|886e7bccdc1159cd6f8f34f77fc4ce4031ca8c7b2277460b8f6a43104da8314a": {
     "seen_at": "2026-12-14T13:47:47.647189+00:00",
     "source": "palo_alto"
+  },
+  "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises|19b5b6b706f813012afb150315a475e8324525df39751c0fa8820f03277bd80b": {
+    "seen_at": "2026-12-15T11:10:08.575292+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching|31b4c67efcddfc924528457f870947562d5aca70d9a1e4361b0200ec8a501f5d": {
+    "seen_at": "2026-12-15T11:10:08.575323+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates|d56f6533b56ae83b58e4e89035b34428aea9545c95c04ee7e9a0894b5043355a": {
+    "seen_at": "2026-12-15T11:10:08.575353+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware|d54317919cae5485a08fd79d6a01f76483e407cc75ace0b06ea8a1a0c613e401": {
+    "seen_at": "2026-12-15T11:10:08.575356+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues|6c3e7b7dc8cba6231c8470de1c04b2cd30c33ccddec09c89512d8eafd5310780": {
+    "seen_at": "2026-12-15T11:10:08.575359+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info|95e7fde25c120fa8aa6293d249350ab1e8fd491bd3b696fd2406643609f4bfa0": {
+    "seen_at": "2026-12-15T11:10:08.575362+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites|470ccb61d03b77141955f1e1079297bbded7c09a4b81d1ae28b1ca071840d4cb": {
+    "seen_at": "2026-12-15T11:10:08.575365+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html|9bbf8762e2d89e9a0152991d4e4f172a56a6288d4eb36757174b8c1ccb31c071": {
+    "seen_at": "2026-12-15T11:10:08.575368+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html|6ffaef0c106253b91d15e3e3dff1da866edbcbd68f763355dc95594a4fe8d1b1": {
+    "seen_at": "2026-12-15T11:10:08.575370+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html|4e61c4102bc33e4a9193e727bb0ed88d3dff5e954c12335994ee2ad09bcbd828": {
+    "seen_at": "2026-12-15T11:10:08.575396+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html|79ac22978051d2bffc2323efc998a5c12c42d0b872ca6f91efc7fc7ca3a05a65": {
+    "seen_at": "2026-12-15T11:10:08.575401+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html|98d7b77af9ac3c72e380ee9ea1724c85d4eb5394387de4a0c34da860852e660f": {
+    "seen_at": "2026-12-15T11:10:08.575405+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html|528844fd6b2cb5fbfbc63fd610853c04a4d7692c1dc055d4a56fbe87ff55d3b2": {
+    "seen_at": "2026-12-15T11:10:08.575408+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html|90493a85d91701d5da2f26c1f386dcfbb79a8d0726a36cdedd90fa86ded6b693": {
+    "seen_at": "2026-12-15T11:10:08.575411+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel|b19b8618fb8b0618a64d38b44c6b118dda33a83270d0c677dc29abdad13c987d": {
+    "seen_at": "2026-12-15T11:10:08.575469+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco|a8e486b3bc9cc3d29c72ce62ceb61be4ac9056e3db54e55d41d3a5a071b896b3": {
+    "seen_at": "2026-12-15T11:10:08.575472+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents|29e44503326b731d26f750c2611fd19788f4afd1ef74ad135d8b0c6fb847ca5e": {
+    "seen_at": "2026-12-15T11:10:08.575475+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach|f9f739c3b2c3a56df1b21d6214b86322c6811b3d76aacf8656dfef5e26758cb7": {
+    "seen_at": "2026-12-15T11:10:08.575482+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june|7f9f652341bc862a927454ea4763ae93c698cf962589835c2ffc07e61c6f9209": {
+    "seen_at": "2026-12-15T11:10:08.575487+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks|e2e2665b0b93b523d0da7e7bd5e83cb48ac4113afbfb048aeb7b6c3b0c63a674": {
+    "seen_at": "2026-12-15T11:10:08.575504+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you|7278d3ad434c5a817c4be42545ea5db7c0ee07c55c68afa8f1388edd57e3e4da": {
+    "seen_at": "2026-12-15T11:10:08.575510+00:00",
+    "source": "rapid7"
   }
 }
