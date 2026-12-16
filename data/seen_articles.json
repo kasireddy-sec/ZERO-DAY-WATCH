@@ -8822,5 +8822,189 @@
   "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you|7278d3ad434c5a817c4be42545ea5db7c0ee07c55c68afa8f1388edd57e3e4da": {
     "seen_at": "2026-12-15T11:10:08.575510+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|1d30f6d8ccee39b3ca88cf21b9ed2a56b3d4b4a1d28b32bd7ee05082ec9a58a1": {
+    "seen_at": "2026-12-16T05:09:58.885990+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|79db17f534bc471c639f2901158e1ee1a3b18e03057609af819904d0f605229f": {
+    "seen_at": "2026-12-16T05:09:58.886009+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08|1adc51247abba2f5e9898b86fb535212295b49f39ab5f464e21d35f39cc70946": {
+    "seen_at": "2026-12-16T05:09:58.886073+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07|d531129f67e0db3cc60d4b55245bba34e67988878d2c082de0bf8e7ccc1ebf0b": {
+    "seen_at": "2026-12-16T05:09:58.886077+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17|4ea31a9c9b74db2827563627688a9b15363a2a5b48c9561fab33b4ea7da9660f": {
+    "seen_at": "2026-12-16T05:09:58.886080+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05|5aa350165c2b7f9613bfcb492cb3ddbd380f22909872cdfb459463c4acb5f288": {
+    "seen_at": "2026-12-16T05:09:58.886084+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11|55ed66fe3a54eb046f45fae506031e69b0dac0ee3f6af4dd378eeeb96d4c91dd": {
+    "seen_at": "2026-12-16T05:09:58.886087+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog|31c6b7b67b0a85ebd86cf961027aa59197ecdca6310f11b6aed7707e4a1e711b": {
+    "seen_at": "2026-12-16T05:09:58.886091+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13|e21d6a27b8e6f7ad4add91e1b11707815f33d3a4567e99d45f73727dccad68ab": {
+    "seen_at": "2026-12-16T05:09:58.886094+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04|aeb5a09a60f848ce1daad7dd871068dfeb90ea1d92a73b3f774f1172292922ed": {
+    "seen_at": "2026-12-16T05:09:58.886097+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03|de2dea05e8eae724baab157a78fbc4fb4f97db1f871ce57fe4d18e299ba18f4b": {
+    "seen_at": "2026-12-16T05:09:58.886101+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10|77ef44618bce664fe4019e63da4835fc0a1dfacda7d1f86cc54dfb561836f7fe": {
+    "seen_at": "2026-12-16T05:09:58.886104+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18|bf619d2ebf62b325c4f0393a77cbb7433d7b5fbc094af1e4b41432273bdfb3b7": {
+    "seen_at": "2026-12-16T05:09:58.886107+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16|12b06689698d790a5464cdd32784646b204bac14acf5703e8db9fe54b9bff031": {
+    "seen_at": "2026-12-16T05:09:58.886110+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06|36a8e8eeac9cb8420e76f1874f3d5580d56fdee1bb17bd35458269c4f9094395": {
+    "seen_at": "2026-12-16T05:09:58.886113+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01|079bb97f5f6cc1a78cabb929422091a635a5343fe18ea2f0eab21ac8c94db38b": {
+    "seen_at": "2026-12-16T05:09:58.886116+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14|cc0e82d0a0be0abcab0bc448583862885e981bf0b0ab706d8d17b95cd32e387f": {
+    "seen_at": "2026-12-16T05:09:58.886119+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09|114782a71b6ad399172b45d1daf3fd22193fd025afa2b347ab25f07f205c2019": {
+    "seen_at": "2026-12-16T05:09:58.886122+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15|c1f50529daf918f5a9d1d6669a9efad8598475588a0e83c7cc74aa11ec28354e": {
+    "seen_at": "2026-12-16T05:09:58.886126+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12|940d120dd00aaed7ab93a81645e01ea1c1d5c00982aa1a37c7389da8f3a49614": {
+    "seen_at": "2026-12-16T05:09:58.886129+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01|4142c2719a1b4a87f5e47e433b629a0959e699f29cc968f19461ccc6ac74c462": {
+    "seen_at": "2026-12-16T05:09:58.886132+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02|d0f4ad97a8bc3dd10db51d750f3b415acce004d63f53707fe7458a8819c0db92": {
+    "seen_at": "2026-12-16T05:09:58.886135+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed|f0b283a5526d7e906ca8146b4e5b08fd4a36d39f0c9a39e7c16cb417c6e22495": {
+    "seen_at": "2026-12-16T05:09:58.886151+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer|c3faf8aebebf02a0324f0701ebf0a707016c53cc5b850f72787023b204674b62": {
+    "seen_at": "2026-12-16T05:09:58.886154+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds|68598bf7ab3c0576a24f9967b1cca0213e1777ade1552279a164302ff7372571": {
+    "seen_at": "2026-12-16T05:09:58.886157+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks|5fa7bd15d1ed3fc60ff8401da423e0f2e00942ce590e22bca42e831e1fcc2f88": {
+    "seen_at": "2026-12-16T05:09:58.886160+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant|2d7982e2582d1937f6a4f5101a87a84963b2dee62ac461e42a6b20a85e528cb4": {
+    "seen_at": "2026-12-16T05:09:58.886163+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html|398d9300525367bb2552fabf1fd186a96dae82aedaa8298ca81a9d9fa5fc5311": {
+    "seen_at": "2026-12-16T05:09:58.886166+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html|d546f2d8d33b57cf52ce0e6f077bec204b53733157cb2a091b5c479d6fcb3fd8": {
+    "seen_at": "2026-12-16T05:09:58.886169+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html|99b159b1280e0c73ab0f13db4d22c419ad9ca18f6a2fef3fcc010d0fc5ef0800": {
+    "seen_at": "2026-12-16T05:09:58.886172+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html|7c0da5ea91292984705a89b6d9b458840e9ed10601661ec5ee24c90af5aebb12": {
+    "seen_at": "2026-12-16T05:09:58.886175+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html|5833286146f65537b3a66eeb77d4566e4a9dc3cd76c440633310cb8c1632eab7": {
+    "seen_at": "2026-12-16T05:09:58.886178+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html|609e4fbb0c60b0e0f2e688a26b2bc6e6d6713ebc3066c673908183321661329e": {
+    "seen_at": "2026-12-16T05:09:58.886182+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html|a1277e5202a1bc9e4b453d3e227960ff7a92b8736f43ce361593e5aa946f0926": {
+    "seen_at": "2026-12-16T05:09:58.886185+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html|7d12f82470e30be550200baf3d483ae092dd9ca2fe3d1222ca8d9124351ad093": {
+    "seen_at": "2026-12-16T05:09:58.886188+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round|3d82d847232fbadfee313e5d23aee9f27b05cdab807130da8fbabc758d6bafad": {
+    "seen_at": "2026-12-16T05:09:58.886237+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding|12bce95a70c3b557c6d0a5d60fda27b20ee7414420522b0c0070c886f35ea17a": {
+    "seen_at": "2026-12-16T05:09:58.886240+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores|8572070fa9c06972641513c0d84a12b515c1181dc78eddd4c821d73d46246b1a": {
+    "seen_at": "2026-12-16T05:09:58.886243+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks|57ac82e26f7c9a3c717b54d8d0105903dd0f7f2098362102cd7ec1456684c88f": {
+    "seen_at": "2026-12-16T05:09:58.886246+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations|b98064fa953ead7ae5e4306c6b77122624928397632b9a1da6a30e0797d8573f": {
+    "seen_at": "2026-12-16T05:09:58.886249+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple|8ae2fcaf966dd33c461db52605844418b29adbf2075150f6247fa7f19666be85": {
+    "seen_at": "2026-12-16T05:09:58.886252+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents|efdc29593934ffd3208d2c9848fb1278fbf1e35230f2c6019c9a9a00cbeb24dd": {
+    "seen_at": "2026-12-16T05:09:58.886254+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days|4870d2ecee6455d5ebe531c15eb7665540b5d151bdfd5c3cf88cb3eea84832ed": {
+    "seen_at": "2026-12-16T05:09:58.886259+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested|5619861bccb70672bf79e6a182e94659e4ec8203a638cefeeac8cce0935ce1a3": {
+    "seen_at": "2026-12-16T05:09:58.886261+00:00",
+    "source": "securityweek"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0337|fd4e4aeeadc3b4e052c6a6fabb71eabd8404234d581da70677c318a856447425": {
+    "seen_at": "2026-12-16T05:09:58.886326+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-123633|44658e152ae33f4aec56ab8b1048f41d8b0f39788a818c7794f9d31d9085c211": {
+    "seen_at": "2026-12-16T05:09:58.886342+00:00",
+    "source": "palo_alto"
   }
 }
