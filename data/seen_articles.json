@@ -9006,5 +9006,101 @@
   "https://security.paloaltonetworks.com/CVE-2026-123633|44658e152ae33f4aec56ab8b1048f41d8b0f39788a818c7794f9d31d9085c211": {
     "seen_at": "2026-12-16T05:09:58.886342+00:00",
     "source": "palo_alto"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks|e9d9c25865658c03eb35b636fbae7acb3b54c67996998e2e49b14f94a94d2ab3": {
+    "seen_at": "2026-12-16T16:14:18.693752+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure|5f662f9666fab24d87c761275bd8f9d7bc0df8f5816585d8d085f40b439020fb": {
+    "seen_at": "2026-12-16T16:14:18.693765+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses|b8e60899a6f800ccf9fa66cdf4d4c50ce9c68ded65c4d9607fc0eb36c7ed5df9": {
+    "seen_at": "2026-12-16T16:14:18.693768+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates|db138b655b392666e4e63351bcca1e915c41dd897234be74a4703a3cc3320dd5": {
+    "seen_at": "2026-12-16T16:14:18.693770+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks|ee0d1da58617e623f084cac6fff1c5698ce04d7a60e889214bd525609b512984": {
+    "seen_at": "2026-12-16T16:14:18.693773+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html|045cbfba76d206a920ee2b6608c9eff7d7d93bae1fa62e8e0aee9a5675de54ff": {
+    "seen_at": "2026-12-16T16:14:18.693775+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/rebuild-planet.html|3e817eebd21f4e7e0a5b76872a07560615d7f811edf2dd9bd8f932f523810b95": {
+    "seen_at": "2026-12-16T16:14:18.693778+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html|ff8a992ed01819898c573ebadf059f3a9a7c1142fffdb948563fd632d51cfca4": {
+    "seen_at": "2026-12-16T16:14:18.693780+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html|28060ca4fe633fd728627c11fe6427de28ea4e9c9e639970447b4b888b47485f": {
+    "seen_at": "2026-12-16T16:14:18.693783+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html|a7dcd80d42e13506d9009db17056f795d75ddd66f108b6ecbad5b71e50305fb8": {
+    "seen_at": "2026-12-16T16:14:18.693786+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html|31d82f35cbafdacd7d8da44b8c6c7b8906525a09fedc461843c5c35136e4bc3d": {
+    "seen_at": "2026-12-16T16:14:18.693788+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html|66b888df017890042fe25962c648b87d7a087d827b1cadadc0bfb25f377f230b": {
+    "seen_at": "2026-12-16T16:14:18.693791+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html|c761b76dc3e58a1f4ccad37f7f424d78f9df00a22a8b546f71031d4315670b2c": {
+    "seen_at": "2026-12-16T16:14:18.693801+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html|a8e17f6e2788bda4cb30e8fb42574b258250c1e45acbece596492ffa38da4a14": {
+    "seen_at": "2026-12-16T16:14:18.693811+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack|21490df8378ce11974adb3f221996190e61d271f32e607ccb4fd1a7af9d1bc6a": {
+    "seen_at": "2026-12-16T16:14:18.693853+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu|b521bbc6e1f74d524617fbe8e9ea72cbf3630f9d8441c1d6705c4fa235f58274": {
+    "seen_at": "2026-12-16T16:14:18.693855+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion|66caadcd18f2e1cb825853d9f5564db49ca4ee78f2e3163f2c92b7f8567e0c41": {
+    "seen_at": "2026-12-16T16:14:18.693858+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability|7a5cc236e4875fb42b2c77cd9044c7510804139c9741e7addba789e51a345917": {
+    "seen_at": "2026-12-16T16:14:18.693860+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward|796c2cd83d458ed5cbaeb50d4a8f8ef8350fac1aecd91715307394e11a6f07af": {
+    "seen_at": "2026-12-16T16:14:18.693888+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks|85610c0c76116f685b883a3bb0dddb5f5b511d4451f049171d47d449642eafcc": {
+    "seen_at": "2026-12-16T16:14:18.693892+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems|8e98f824c0ef76aa2b5b53b6c337019d125834d8c2dfd2b7abe7e004a6220e2a": {
+    "seen_at": "2026-12-16T16:14:18.693895+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day|1d0554e306f55c5bdefb262ec0561db8f5e15aaadd773a3ff49d57f674425bdb": {
+    "seen_at": "2026-12-16T16:14:18.693898+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack|a5f6f23734df3dc6290ed04a6100999def77c0ee1cb340903dfd8ce0fc1e9269": {
+    "seen_at": "2026-12-16T16:14:18.693901+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak|bb4f6331cd2a0b94794542466caa0567c3b86d91e2a0bd932474092aaa3c85d8": {
+    "seen_at": "2026-12-16T16:14:18.693921+00:00",
+    "source": "rapid7"
   }
 }
