@@ -9102,5 +9102,153 @@
   "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak|bb4f6331cd2a0b94794542466caa0567c3b86d91e2a0bd932474092aaa3c85d8": {
     "seen_at": "2026-12-16T16:14:18.693921+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|dee4aeba4140d49e01e635d58778114ca4af1903b18dc18a080879dc4bb08e43": {
+    "seen_at": "2026-12-16T23:11:00.468550+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|13d440064e24c593b6277ffdd36ae7dcf11289e107c83ee3928026dde8be90cb": {
+    "seen_at": "2026-12-16T23:11:00.468570+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|9b26ac0c19df9f8125802b89110ac5dd5f07eb61c30b65286ea415e6fb72ce4f": {
+    "seen_at": "2026-12-16T23:11:00.468573+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|87a00c676f83d88404d33b48f548cd103f2548ee1e905d4525a320f170485233": {
+    "seen_at": "2026-12-16T23:11:00.468577+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|93b219d7b0c292ba3820f35aa1d33258a380271eb35a861b454a6b12b338e110": {
+    "seen_at": "2026-12-16T23:11:00.468580+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|c4cf9f881b8ac89cab35c402d0a363b0ae3c894a961eb5e0f7a94f8d15e7b868": {
+    "seen_at": "2026-12-16T23:11:00.468583+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|ddea7516a6c0ae556afffe185f093e8ca0f49c3332a079405b112d5c4d378263": {
+    "seen_at": "2026-12-16T23:11:00.468585+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|c1c947d9832ccc5673e5c4bc859bd1fe5a06b6650c6d1281c848eed5e3e579fa": {
+    "seen_at": "2026-12-16T23:11:00.468588+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|90b95c1e8574b36902f83448d6b2902e40ff4db52b866dae8f7d1c29b935d4aa": {
+    "seen_at": "2026-12-16T23:11:00.468591+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|898aa571b706cca149ad90234af575e4ee553337455de26ce74b2ed543f07dc8": {
+    "seen_at": "2026-12-16T23:11:00.468593+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|6937c331e8cac5b59c29cc81d10e54ee5efce783d41adc64e830547df3d2d33c": {
+    "seen_at": "2026-12-16T23:11:00.468596+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|9ec4d8b18c0a8b560c2610bebee87646d66da2bb4232e6fbc11367dc89d3cd17": {
+    "seen_at": "2026-12-16T23:11:00.468598+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|26ef6987c8a7fbf92faaa01de0c08c4a1aaebc6a8f2c72db901de7ca0173ce14": {
+    "seen_at": "2026-12-16T23:11:00.468601+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|257044ab692f450f94c5ffa988f12016c42273af40eb4ac53eff1b7a8a78a0b9": {
+    "seen_at": "2026-12-16T23:11:00.468604+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|2530ec5b6ba7a0ededba9046a7414a6ae7520e05764934b1ca2490ba833c9eb2": {
+    "seen_at": "2026-12-16T23:11:00.468606+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|65fc2b1bf517926e58d0930c8166d914781e2afbff550717ef17c97692d983c0": {
+    "seen_at": "2026-12-16T23:11:00.468608+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|fb1d6f2a36af20726fa3fc869ccd867ce4f5fe9df2a7b94333d5c057834d4153": {
+    "seen_at": "2026-12-16T23:11:00.468611+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|467dd7d76aa9077a779e3c92158dd5912436a48ea6b62cc8f6a392bb4d53fd33": {
+    "seen_at": "2026-12-16T23:11:00.468614+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|785c47c7de61f1f8b3a8373de43d5252badb6aa1898a597cefa7234cb98b255f": {
+    "seen_at": "2026-12-16T23:11:00.468616+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|1eb502c3e83fed1e0d039c2e29e4c6f0975185f42b4ad107cc8ae113246b30d6": {
+    "seen_at": "2026-12-16T23:11:00.468619+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|23de7c2ea2d77a6a1dcbf9b1b8fb414a7197e1918fd67471c742fbb00cdbcbca": {
+    "seen_at": "2026-12-16T23:11:00.468622+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|4fbb9c550ec4be0e71c49a1ca5cb420d511f206bc3094eb4ee85efcd6646b950": {
+    "seen_at": "2026-12-16T23:11:00.468625+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog|ef8d9cfc38317f29714a7e44b99de870fe65fe1e029a73f026168ab148997178": {
+    "seen_at": "2026-12-16T23:11:00.468676+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers|6c08bcc92455a954acb3ed5503352211261dfa7e07851e8bdf2d44c9448f9d27": {
+    "seen_at": "2026-12-16T23:11:00.468720+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details|74d94dbcaa54056914b161c0f3f47d93de3e35691018600a39fc8198b6bf8fbe": {
+    "seen_at": "2026-12-16T23:11:00.468722+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident|8682aa4750318b8a3a09cf3df52adf864bcbadc27a86505bdfea0ff4443678af": {
+    "seen_at": "2026-12-16T23:11:00.468726+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts|aaf825af9e4201b8cf34107fe714dc7a18571d3a4929cbe248b6f4e550189898": {
+    "seen_at": "2026-12-16T23:11:00.468728+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks|29b7d96ef2c502a28b50213d09422235cc5aaaa11bcb4747f81c2de90086cad6": {
+    "seen_at": "2026-12-16T23:11:00.468731+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html|024674924da63372b95c86d370c91eb4e7a58b4d66157a1be17885babb7bb716": {
+    "seen_at": "2026-12-16T23:11:00.468734+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html|ceb6425b93312ea388e453ea34633c7ae5658f4d1d3cdc44eaf98568106cb713": {
+    "seen_at": "2026-12-16T23:11:00.468737+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html|df0c8704f8475c84e261fa5e74930cd0cd66d788c5bd0aa4bf065da069db9ac6": {
+    "seen_at": "2026-12-16T23:11:00.468740+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html|ba4d26dfe11c42b1ea2af68d4f7f081b1ac5dfbfa8c008d35799b477d231e0ad": {
+    "seen_at": "2026-12-16T23:11:00.468743+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html|b462b323a0ff9c7ce705023e80c9c784b2d7daf792bfc9d35d048d73836a59a6": {
+    "seen_at": "2026-12-16T23:11:00.468746+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html|9fb205525060b809a341df93988515c0e562d91f5f6057c587779f6e825d54dc": {
+    "seen_at": "2026-12-16T23:11:00.468749+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability|0e44580be7999fcfd92a0ef62fd589f75dd6c69139a2209124e207ac5005e095": {
+    "seen_at": "2026-12-16T23:11:00.468811+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd|4438c345bb59832c1b7aa3527bd2280f5408826eb0194c4682508b0f6e707b02": {
+    "seen_at": "2026-12-16T23:11:00.468833+00:00",
+    "source": "rapid7"
+  },
+  "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026|00331c472e9554c446e6d6642f8d914435a9a83baf1d8c1a6c98a84fe64ae169": {
+    "seen_at": "2026-12-16T23:11:00.468862+00:00",
+    "source": "zdi"
   }
 }
