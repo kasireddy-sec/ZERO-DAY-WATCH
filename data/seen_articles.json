@@ -9410,5 +9410,77 @@
   "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2|51a79aaecc2378633918ef5f69ef2fe58e253cabd19e62639457cedaae1e1494": {
     "seen_at": "2026-12-17T16:48:19.837320+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|79d50c0341e7b7fb0e692be8dbd4f9d86477a4c31b75c75672285fa3c8852b92": {
+    "seen_at": "2026-12-17T20:56:39.249245+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|51ea33da0db52bb1ed782fa7f388a7164ce0cc44c7f23f9aa3f5aed4600162b4": {
+    "seen_at": "2026-12-17T20:56:39.249262+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|e8cac53754cafc3ab93f7ff5668c900d76db1ac62ecebc24047a2436f4da7500": {
+    "seen_at": "2026-12-17T20:56:39.249266+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03|f04467d5c1f13144e05cb295ac86fc8df6aa61c52a640f1ccf49cdb0a160df99": {
+    "seen_at": "2026-12-17T20:56:39.249326+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05|a37cdbef7b8cd85e62271d1f76c35fa0ae3577c90ba66d4406b3a2a055db5b0b": {
+    "seen_at": "2026-12-17T20:56:39.249330+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02|3d0f7fa44a553fe350c25b7b54efa9f56407058d11c876216ce51502095daee3": {
+    "seen_at": "2026-12-17T20:56:39.249333+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07|88bcc94e253ce3c95d101d5377f273e894395b1790a82606d7d26b7fb7ae5189": {
+    "seen_at": "2026-12-17T20:56:39.249339+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08|a8fefe11b8cf89a2d87327c03105fa607e20ddc5b9276cd5f8738ab7046aa38f": {
+    "seen_at": "2026-12-17T20:56:39.249342+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09|b35a36abf6d9d7c4a050d5a8909a1ad56d7fdd9a2cd8025f1820334ec2da2de1": {
+    "seen_at": "2026-12-17T20:56:39.249345+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06|8e9a7dfce9fe9ebc6035c4f2137bb6f0c9fa55cbae5feb44d80b7460bfc6013f": {
+    "seen_at": "2026-12-17T20:56:39.249349+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04|c2384e2237553e3fb94f753bafedc89c7c6376c805d6ea5d672293d02fe5c712": {
+    "seen_at": "2026-12-17T20:56:39.249354+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data|5d13aad243c6a62e5c11a932234cc5d949c0513e35b7cca2fce0daedd9d11443": {
+    "seen_at": "2026-12-17T20:56:39.249385+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups|eb813dc2fbdb3abccac92d5582dc6bc4fe3cad228d513731e2b8c115de490ddf": {
+    "seen_at": "2026-12-17T20:56:39.249388+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims|c12130ba92c44272ef09d8de396708316b476642d58328d98d4c46b8aab0da9d": {
+    "seen_at": "2026-12-17T20:56:39.249391+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html|138efea3813da1ebbf1866008498eb6fe2a06437cd68b7f92ab52d053b3886f9": {
+    "seen_at": "2026-12-17T20:56:39.249398+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html|b01522dbfdff138ed6e411438c89479df05464cdb806e8fa39dd7e1b3806eb85": {
+    "seen_at": "2026-12-17T20:56:39.249400+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html|2856088174c90ebaae04695c2a87b9257d62b53661ae12672962c4351ae3142b": {
+    "seen_at": "2026-12-17T20:56:39.249423+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities|51ffc09358f64fbccc13ee247c06f92aee0d0fcefe7ec791390c0e1c21ca9aff": {
+    "seen_at": "2026-12-17T20:56:39.249461+00:00",
+    "source": "securityweek"
   }
 }
