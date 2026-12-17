@@ -9254,5 +9254,61 @@
   "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave|ab42e0f398193aa12cfa7412aaa7204e7a8048760f32cde695347a2f576912d4": {
     "seen_at": "2026-12-17T03:25:15.234781+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices|775e75e7909d2b9696a25b63e811505bd8b5d66a2224356edb181d1ec91875de": {
+    "seen_at": "2026-12-17T10:18:15.056953+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html|0ed72b9159c67c281e0d69f59160892fde4deaa7749c07884356b7a41d722fa6": {
+    "seen_at": "2026-12-17T10:18:15.056978+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html|939821445acb88d71519f7215992be92d13f82d2048ab173e7ef99d9bcadc4bc": {
+    "seen_at": "2026-12-17T10:18:15.056982+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html|6960640ce81ed4ef456498f4f9cd227b8e18dbee2e8cb08df381f66701c160bc": {
+    "seen_at": "2026-12-17T10:18:15.056985+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html|6d42db9adb95f626f39110dfad97ec3a1ff016f329b0aa8075d3edda105e60c3": {
+    "seen_at": "2026-12-17T10:18:15.056987+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html|811a0609234f4353f055cb7c445e4e1bf46469f30dcf915bbf9fba648a5e70c9": {
+    "seen_at": "2026-12-17T10:18:15.056990+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html|954ad6c9a3a2cb4048efa8b5ebbf1f7eb703265bfbd8da5aca02722417989585": {
+    "seen_at": "2026-12-17T10:18:15.056993+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html|b4d180e25a4adf53a62edadcfc6ec93109fec989916bba7b73cd60b246a7cfed": {
+    "seen_at": "2026-12-17T10:18:15.057008+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html|68f91a4e951e1b04a2def66c7f951139d624bc8de2fd1d13c2235f49e7073524": {
+    "seen_at": "2026-12-17T10:18:15.057014+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html|3309c9ade9d42a0747e92e49324798c66b7f59a763a9672a2c67ba97a539f96d": {
+    "seen_at": "2026-12-17T10:18:15.057039+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html|f84b2b70b4ee98cab3061c985865364125d1c1a23e389c4ecdb6d790cccd6847": {
+    "seen_at": "2026-12-17T10:18:15.057056+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation|eba32dec493820ea8675faf4fa2ad4666f0694fb2ef0d2820204fd0a07c57099": {
+    "seen_at": "2026-12-17T10:18:15.057065+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack|a4a26f4249cf76c88a21b7fcb089e7f881dffb94c5f51137a4c48966aca01f56": {
+    "seen_at": "2026-12-17T10:18:15.057095+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd|f2933408383d3783fe93def549b9a269b7a97753f377459a23ee848821f901c6": {
+    "seen_at": "2026-12-17T10:18:15.057126+00:00",
+    "source": "rapid7"
   }
 }
