@@ -9310,5 +9310,105 @@
   "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd|f2933408383d3783fe93def549b9a269b7a97753f377459a23ee848821f901c6": {
     "seen_at": "2026-12-17T10:18:15.057126+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01|f2a4d4c8cd94e2cb6c1537b755884aca512abdf15ceef1054989de5bc45f1f6d": {
+    "seen_at": "2026-12-17T16:48:19.837155+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01|ccdeeb921806f4402ddd7b37199adda82ad9b7d9bf92a6ca24febc5e04ef372f": {
+    "seen_at": "2026-12-17T16:48:19.837167+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02|0125c6eba85c632870d39246913b1c5cf7002d2710b2ee0a0cdedeb498c93803": {
+    "seen_at": "2026-12-17T16:48:19.837170+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php|40bff37e1844513ea279ffc136cb9cf61eccf3c4df36a0da1766e03d351c6748": {
+    "seen_at": "2026-12-17T16:48:19.837200+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy|054f422db87e4729e68d6ecac9558c6d6a25e3fc02e89c88532cf68e36125872": {
+    "seen_at": "2026-12-17T16:48:19.837202+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware|f3382a674f45f70dd41c9b627c2cdf7d6e59e89093052b5dd9a1aab9d4fe5504": {
+    "seen_at": "2026-12-17T16:48:19.837205+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks|ab2e82af0bd2255fa388c29b327f927f2d7859133bcdc455ecb7e4d15f1e0611": {
+    "seen_at": "2026-12-17T16:48:19.837207+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design|b2d1213a6bdaa0334f2b61a6948521319ba8f1dcb9dd78dc84801502c22274a0": {
+    "seen_at": "2026-12-17T16:48:19.837209+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html|8a000b714c912d9a006893a8abae301bb7b2a8233468dbff40d2a4f13976a4af": {
+    "seen_at": "2026-12-17T16:48:19.837211+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html|7e596bfd40f5f855095941e3badb16d255568f5ce32e610aae04805d98b04ac6": {
+    "seen_at": "2026-12-17T16:48:19.837213+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html|bc605448a91596f72571afd76e4aa5647689e7757d77e87eaa5c20eaa75a2d3b": {
+    "seen_at": "2026-12-17T16:48:19.837215+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html|7d60d999dc329b5974fe61afd3822617c756e32ca1110626ff83ab06517ef70c": {
+    "seen_at": "2026-12-17T16:48:19.837218+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html|7bbbfa577b891d6c9ab32b2ea7c4d69448291802ea0715c3454d5fe3deb163b2": {
+    "seen_at": "2026-12-17T16:48:19.837220+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html|803790f3f721b8851f9435e05500fd4acdce16be4c6ccae4f7a1586f66df0703": {
+    "seen_at": "2026-12-17T16:48:19.837223+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html|6ab2ceafb9f5160a05fed8e0f8f9aa0171c4376c014b1a4467b5c7697ac16ae6": {
+    "seen_at": "2026-12-17T16:48:19.837225+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed|13715dab28da308a69c6a32d79e140bb8297ccf8411a675ada1b4e9b64c9b6ac": {
+    "seen_at": "2026-12-17T16:48:19.837271+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability|0c4b76765d9a22d8c8343bbd2a579c80495b7f81dd7477da2a77259d4706900d": {
+    "seen_at": "2026-12-17T16:48:19.837273+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability|f571bc1d948886fdd4762d25597755b62e5e545a4f797b282268f58cb80b872a": {
+    "seen_at": "2026-12-17T16:48:19.837275+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people|8c1a0349fec45eaa4ca4905f952421cdd96d7ccb5a0a34f7072148d9444c82c7": {
+    "seen_at": "2026-12-17T16:48:19.837277+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks|a7e35dcbeb46ca0ed1688e94f2df904a8a9c65611f556424b5251f7fe116c8c3": {
+    "seen_at": "2026-12-17T16:48:19.837279+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat|972ba1cd68ba913846d62c72779f5eacb1968d467eac272b9b6e73737621d7ea": {
+    "seen_at": "2026-12-17T16:48:19.837299+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/it-2027-security-priorities-first-90-days|4d436a9e5a70674a721e16e905f466129215dd9fb03e78e4e29ee739a00fc711": {
+    "seen_at": "2026-12-17T16:48:19.837302+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4|280db8616e7ec09fd5d12e39da5d96a656b5e7a23cc772867293c4097b5f6d8f": {
+    "seen_at": "2026-12-17T16:48:19.837303+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3|da51888367d085fe5d301176d808499c4d306e64797a0d784b8b9a45e1d4eb85": {
+    "seen_at": "2026-12-17T16:48:19.837314+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2|51a79aaecc2378633918ef5f69ef2fe58e253cabd19e62639457cedaae1e1494": {
+    "seen_at": "2026-12-17T16:48:19.837320+00:00",
+    "source": "rapid7"
   }
 }
