@@ -9566,5 +9566,41 @@
   "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks|44f78b9a33be4ce953ab6dfc7ca28bf86b66a21a4c8fc908d581bbe321019bde": {
     "seen_at": "2026-12-18T11:58:18.297846+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk|76f2595e97f35cb849773ea2d20b27fae2bd4f6f455ab8775daed92296119781": {
+    "seen_at": "2026-12-18T17:30:12.985370+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html|b619eaadf0c2027f971103b4f687204684243acc2f403f9428c435787a110dbe": {
+    "seen_at": "2026-12-18T17:30:12.985392+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html|632196d06fe301f3e23fbee697e64f660b1194a754bfe4baa3c3c30a540f5c87": {
+    "seen_at": "2026-12-18T17:30:12.985396+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html|d97d8741f8c4fdd7cba626c5c342b92b2f3e92c14243b7f71d0921d9d8d823d5": {
+    "seen_at": "2026-12-18T17:30:12.985400+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft|7329f725b0eaa5bc1c5bd45232981c93afc00208535779bc5616c8fb8a776149": {
+    "seen_at": "2026-12-18T17:30:12.985460+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach|8ac1dc6d1c2bdd31578f4ec02455d0a6a72b9d0c82f197c9d7b5f002cf34d944": {
+    "seen_at": "2026-12-18T17:30:12.985464+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage|1059bb298e45f4524fb77240d19f4900850598a64dd65696eef161723843c63d": {
+    "seen_at": "2026-12-18T17:30:12.985466+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks|44b5b0f054cd2fd480d20ed072a91de947d5a8766ea93640bbbf12f520123afa": {
+    "seen_at": "2026-12-18T17:30:12.985469+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin|7024b5f642945c83b28caf9d8c73014a017d74c3f3283302b35d7784644d595f": {
+    "seen_at": "2026-12-18T17:30:12.985492+00:00",
+    "source": "rapid7"
   }
 }
