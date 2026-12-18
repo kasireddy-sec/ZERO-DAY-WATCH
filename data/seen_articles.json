@@ -9602,5 +9602,81 @@
   "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin|7024b5f642945c83b28caf9d8c73014a017d74c3f3283302b35d7784644d595f": {
     "seen_at": "2026-12-18T17:30:12.985492+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|95ffabbb1c7c976968369577c5b0bb6c7e08a53e289ff6f091ca7672dcc61381": {
+    "seen_at": "2026-12-18T21:17:40.931505+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|69419b1cdd1f4ec68a9a6f418465807691f150ccd04879a9e5cfad2f072dfbe1": {
+    "seen_at": "2026-12-18T21:17:40.931521+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|e2ede4583c039cc0a71ce4d61525b539ef7166450a69778c2da9e0369b73c77a": {
+    "seen_at": "2026-12-18T21:17:40.931525+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|f92b753ae786d69e2be9c97215fdc094eeecaf94eec9ed614fc60decd9346dc2": {
+    "seen_at": "2026-12-18T21:17:40.931528+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|aa15c02f3a3eca6da0167028682890abc4003a3e2beee9aba73d48ae57abf2ca": {
+    "seen_at": "2026-12-18T21:17:40.931531+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|35b5ea3ee5c65361bfc4394931c04384ae373b445d28fcc424c0db0d11a54fd1": {
+    "seen_at": "2026-12-18T21:17:40.931533+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|eb65cde3c2c05bf726551fec6e7829be9a43f0b68f0e9d6f7f4c443c2e4b06ca": {
+    "seen_at": "2026-12-18T21:17:40.931536+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|40bbb3a3f180cfbf4f05ed2f5f42501fb810d69a595b8dfa68c85b7455598b61": {
+    "seen_at": "2026-12-18T21:17:40.931539+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|026cec49a3f45523dacbf93aefd2b93c7b04de91564a1d3266a2b4f71aee8eed": {
+    "seen_at": "2026-12-18T21:17:40.931542+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|e12fd9cd2ad6e589825773647e96c6072e84336b00a4240355dac4b0b515cb9d": {
+    "seen_at": "2026-12-18T21:17:40.931544+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog|4a16329e71cfd9398c7b6aab2d4b2790d5847c5d4ca5d5806979b92c271e28bd": {
+    "seen_at": "2026-12-18T21:17:40.931599+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat|6af6fa96e709cb5c4e920dd30e1e08758f3802632ea18ffe315c9f8bc0ccfcab": {
+    "seen_at": "2026-12-18T21:17:40.931640+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales|63f106b5035f9e66952450d9d541050fc8bd805bea3b2a125691ff78968b671a": {
+    "seen_at": "2026-12-18T21:17:40.931643+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site|72586ce87b04e3b0bac14ae92dbdf1be3102d98956a0bcc696c8a65af2a73f8d": {
+    "seen_at": "2026-12-18T21:17:40.931646+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html|bd0a1f8e086c21fa55cdc30298bc2bb64d2cb14a304dd93d0ad236ac9520055f": {
+    "seen_at": "2026-12-18T21:17:40.931651+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html|b1c8292ad4cc4ebd11a8645217c5a5197e684325cc1f98f61e2311e1e1bccf97": {
+    "seen_at": "2026-12-18T21:17:40.931654+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html|9fd32b38b812d3ec91a2d84599996e0b3fb20528ad29a19db362e4667156e78c": {
+    "seen_at": "2026-12-18T21:17:40.931657+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html|4fa5e67743ff9cb3f5c54be1d29569669b02b8d3c409684c01fe05dd0c81f8f4": {
+    "seen_at": "2026-12-18T21:17:40.931669+00:00",
+    "source": "thehackernews"
+  },
+  "https://projectzero.google/2026/12/linux-ip-concurrency.html|ab534a69f6612ddc530eaf95a35b6cb420d3b36c72b8cec39d179d38c2bf3db7": {
+    "seen_at": "2026-12-18T21:17:40.931725+00:00",
+    "source": "google_project_zero"
   }
 }
