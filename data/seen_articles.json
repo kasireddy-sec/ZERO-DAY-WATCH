@@ -9482,5 +9482,17 @@
   "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities|51ffc09358f64fbccc13ee247c06f92aee0d0fcefe7ec791390c0e1c21ca9aff": {
     "seen_at": "2026-12-17T20:56:39.249461+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog|889249f1facadf42eef0805f720cef9aa9f1d4c8829d9d92edcc4d2d0880f75b": {
+    "seen_at": "2026-12-18T00:13:10.768763+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02|e7b5c324acf6ddcd8eac4221012337435680f65611cf822dcf0b55c58aa69231": {
+    "seen_at": "2026-12-18T00:13:10.768782+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php|96f8632f62796480c3444a6a7642c7de0485e6126029869c7d180c792cee8bf9": {
+    "seen_at": "2026-12-18T00:13:10.768809+00:00",
+    "source": "bleepingcomputer"
   }
 }
