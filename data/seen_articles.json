@@ -9514,5 +9514,57 @@
   "https://security.paloaltonetworks.com/PAN-SA-2026-0006|2d0efe6af3dac0319b191a9182533a094b47d579945b399af05c1a8898996785": {
     "seen_at": "2026-12-18T05:45:14.781557+00:00",
     "source": "palo_alto"
+  },
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks|25ce80931ea9b1dba1852a148f220d2684688b1bb1d3bda73a5e64a5204a041b": {
+    "seen_at": "2026-12-18T11:58:18.297732+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees|6bbc4a88deba57e7ff85481ae248c81f57b39fccbfa73574eebbb58944833f07": {
+    "seen_at": "2026-12-18T11:58:18.297752+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks|f143561d96148c15a5d3713c3f7d956b456e1c74b3d92aa84dd0020e9ce1ab20": {
+    "seen_at": "2026-12-18T11:58:18.297757+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview|512a19c659ee2b8ac316bc87605540707793ee3db0b72edddac41a6e04d72d34": {
+    "seen_at": "2026-12-18T11:58:18.297761+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html|f82bba8308db1e3060ce6d415b854bd92bd04976dcd247d1c6facd8250a6b147": {
+    "seen_at": "2026-12-18T11:58:18.297765+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html|faaad4ae65d7d15bfe4090b2ecb38a7d94faac1cb853b854be7b795b6d785960": {
+    "seen_at": "2026-12-18T11:58:18.297769+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html|04f532b7f6ccee44cc8f91d6d342bfd9d642c6c7e4166e272fbbb271950a09f5": {
+    "seen_at": "2026-12-18T11:58:18.297773+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html|9b8bb5ee4a3dd3b5957fda018e639a8862459ff1084994880544475efab686bf": {
+    "seen_at": "2026-12-18T11:58:18.297777+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html|f005ea55acd83bdd6bc04b1d9c751ffb3a2d57acb21bef63df949b35ff3557d6": {
+    "seen_at": "2026-12-18T11:58:18.297783+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks|f203349e6351b9c3a322a79cec26393ec201f187a4c75dfb0db580051af93574": {
+    "seen_at": "2026-12-18T11:58:18.297835+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack|234cd980a55f0cf858d9aba33fe4abcd4446a410a270e907396705aeb9979157": {
+    "seen_at": "2026-12-18T11:58:18.297839+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november|22d9a1bff869f8e972426edf6062be85425206b5582fdbe627571890f407d24c": {
+    "seen_at": "2026-12-18T11:58:18.297842+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks|44f78b9a33be4ce953ab6dfc7ca28bf86b66a21a4c8fc908d581bbe321019bde": {
+    "seen_at": "2026-12-18T11:58:18.297846+00:00",
+    "source": "securityweek"
   }
 }
