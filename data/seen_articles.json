@@ -9494,5 +9494,25 @@
   "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php|96f8632f62796480c3444a6a7642c7de0485e6126029869c7d180c792cee8bf9": {
     "seen_at": "2026-12-18T00:13:10.768809+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09|b742f809722305a12770576fed00d4be7598559c5096064202e689e2949508c9": {
+    "seen_at": "2026-12-18T05:45:14.781358+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html|68068356962c63a430122d39bea77f60c15a341a7e3d010c2e26d12269ddb6e9": {
+    "seen_at": "2026-12-18T05:45:14.781418+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html|2b78c6914121a86334cc318c3f070e1569710a823d5b7bd012a4b30fc627d22b": {
+    "seen_at": "2026-12-18T05:45:14.781423+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html|2a3f33303308ff5f96199ef4d2a9c17c0f12bb8c8d5d105b877b674b81a3c155": {
+    "seen_at": "2026-12-18T05:45:14.781427+00:00",
+    "source": "thehackernews"
+  },
+  "https://security.paloaltonetworks.com/PAN-SA-2026-0006|2d0efe6af3dac0319b191a9182533a094b47d579945b399af05c1a8898996785": {
+    "seen_at": "2026-12-18T05:45:14.781557+00:00",
+    "source": "palo_alto"
   }
 }
