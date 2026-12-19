@@ -9742,5 +9742,9 @@
   "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree|8e597dbcc6934c2a84836dacb797ec2903ee082af2bf48f93149dbdbb2add801": {
     "seen_at": "2026-12-19T16:01:16.062369+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware|476d1669ad46ac3c38aa8cd8c1c6be8f48bef4a49b7d8c0528a29d69a01e433f": {
+    "seen_at": "2026-12-19T19:44:18.799532+00:00",
+    "source": "bleepingcomputer"
   }
 }
