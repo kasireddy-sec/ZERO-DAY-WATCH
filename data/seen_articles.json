@@ -9694,5 +9694,37 @@
   "https://security.paloaltonetworks.com/CVE-2026-0339|19d8942df514b3cf80b820a1e940ee03a7e3ec73203e10bb12e740f431f7c5d4": {
     "seen_at": "2026-12-19T00:48:40.430072+00:00",
     "source": "palo_alto"
+  },
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html|b6e819129c7ba386e5740abb1dc34f97d871cfab73a8331d634c3799ba86f09c": {
+    "seen_at": "2026-12-19T11:28:47.611582+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html|d965b1bfe1ffbafa533c1caae3256a0b10443dc0c808e3faf5d580ada94a5e69": {
+    "seen_at": "2026-12-19T11:28:47.611601+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html|c4a81fdf90565bd1aebddc36a062dc7e294ce7d4d99c63b730f0eaf7b1c4099b": {
+    "seen_at": "2026-12-19T11:28:47.611605+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html|d223069cd6ab1395e525217bfb1e9fed450a82b8e36bbb465f13731a6a3a4ea6": {
+    "seen_at": "2026-12-19T11:28:47.611608+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html|b6459261469ec1b1fda67b7ab02d00df4a4bf123f0d7539df1620d370959ba2f": {
+    "seen_at": "2026-12-19T11:28:47.611611+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html|2fa012dec4f87cf0ac429e5ca27d1ea0135d3f124fb532ea9c014e7056ed1756": {
+    "seen_at": "2026-12-19T11:28:47.611627+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html|8d66702aee35cbb67d4a4fb58b48c4c328ace1a2f142108e73f22079ac3a004e": {
+    "seen_at": "2026-12-19T11:28:47.611643+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html|2dd7c0d0bd7de2b60ef4e23ad8618b8409acc6b133d41468b53bda0b201d6fd4": {
+    "seen_at": "2026-12-19T11:28:47.611651+00:00",
+    "source": "thehackernews"
   }
 }
