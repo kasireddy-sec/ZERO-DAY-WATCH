@@ -9678,5 +9678,21 @@
   "https://projectzero.google/2026/12/linux-ip-concurrency.html|ab534a69f6612ddc530eaf95a35b6cb420d3b36c72b8cec39d179d38c2bf3db7": {
     "seen_at": "2026-12-18T21:17:40.931725+00:00",
     "source": "google_project_zero"
+  },
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients|d519ce9279e2d3d7b4f3e18466abb38df52bed90462dfd609ec984e5b382fc85": {
+    "seen_at": "2026-12-19T00:48:40.429902+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat|7b1b4a9d3503aebc443d736a5a5994dd7c192d26dcdd60b8125d70e8413c87a9": {
+    "seen_at": "2026-12-19T00:48:40.429920+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0340|f3d4d1235650e01cfde14f5831b55096430930b446b7cd0f78b20afccba51d23": {
+    "seen_at": "2026-12-19T00:48:40.430069+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-0339|19d8942df514b3cf80b820a1e940ee03a7e3ec73203e10bb12e740f431f7c5d4": {
+    "seen_at": "2026-12-19T00:48:40.430072+00:00",
+    "source": "palo_alto"
   }
 }
