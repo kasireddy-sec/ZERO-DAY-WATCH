@@ -9754,5 +9754,9 @@
   "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm|52d785e1331c0a13a177e52c45f3c314826ba0b4fc275cb96852b252b6e78ed5": {
     "seen_at": "2026-12-20T14:03:50.769280+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector|8c62c39409f82685b930320c546448454d55481f8b9a0d98217984c8c87a362d": {
+    "seen_at": "2026-12-20T18:43:03.148224+00:00",
+    "source": "bleepingcomputer"
   }
 }
