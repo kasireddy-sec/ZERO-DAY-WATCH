@@ -9750,5 +9750,9 @@
   "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003|7454a6559d9f36c5170915479791dfed25f50237a917e5942b40e320d6367599": {
     "seen_at": "2026-12-19T22:46:15.660653+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm|52d785e1331c0a13a177e52c45f3c314826ba0b4fc275cb96852b252b6e78ed5": {
+    "seen_at": "2026-12-20T14:03:50.769280+00:00",
+    "source": "securityweek"
   }
 }
