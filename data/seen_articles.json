@@ -9758,5 +9758,17 @@
   "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector|8c62c39409f82685b930320c546448454d55481f8b9a0d98217984c8c87a362d": {
     "seen_at": "2026-12-20T18:43:03.148224+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts|bc3345fc5a78aa62952cae64e5e6836c48d4978296f243b7018a5671f0f80c10": {
+    "seen_at": "2026-12-21T07:43:39.948827+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html|d9c5c24ec2cd2677e8a8050efc04d5a30dcab3bc0d3c29ffbe2ae0754f92a1ab": {
+    "seen_at": "2026-12-21T07:43:39.948857+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html|2654f65cb9c043b6ed7291ab0c4db5c6f7b73c710c0c43e6f902adda464d48cd": {
+    "seen_at": "2026-12-21T07:43:39.948883+00:00",
+    "source": "thehackernews"
   }
 }
