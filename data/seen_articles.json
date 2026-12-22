@@ -9886,5 +9886,25 @@
   "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html|02c7dee5b20548c1d560ab5252c51eb7d98aada87264582f2b6dca3c768a300c": {
     "seen_at": "2026-12-22T00:02:02.605140+00:00",
     "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html|b6c4898e6e68fde45f5ed0bae32bbe39f979f2d32184e8efc4dcb4790cf2bb70": {
+    "seen_at": "2026-12-22T06:56:16.968402+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html|c34012c5ded23b28f4da811985ed7863e125324feec33d7a25ab157eaef66c65": {
+    "seen_at": "2026-12-22T06:56:16.968422+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html|9fae1bed02c477dd001d4bdf1e17a8ca383480b9c010f0c001acc6150ad0f58c": {
+    "seen_at": "2026-12-22T06:56:16.968427+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html|48fed4d9398150a83213d3ac57c5c3c7a4008ea7dc976e51166ab52371b6185a": {
+    "seen_at": "2026-12-22T06:56:16.968431+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html|46f9c4d8b0781083f83aaef500cc3b2d11877ee08ec68b78235eed82a0dcd164": {
+    "seen_at": "2026-12-22T06:56:16.968440+00:00",
+    "source": "thehackernews"
   }
 }
