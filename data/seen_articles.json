@@ -9906,5 +9906,85 @@
   "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html|46f9c4d8b0781083f83aaef500cc3b2d11877ee08ec68b78235eed82a0dcd164": {
     "seen_at": "2026-12-22T06:56:16.968440+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison|2a4912c57cceabaa34dcef5dfbf3c10edfaf3e4c1cc02b22ee8710fba699bdbf": {
+    "seen_at": "2026-12-22T14:47:47.964395+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack|c5e4f0b659ad48003443248c5ee4bdcd7866b10f09de0198ce269966c662da54": {
+    "seen_at": "2026-12-22T14:47:47.964415+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks|c531bd11ef4bb7dbcbb7f75789f112fc33de82baebb5d86f3b5758f5af30b3b7": {
+    "seen_at": "2026-12-22T14:47:47.964419+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation|7bc16fa6554ded6de7aed860a422f038af94040e66d15553e0efa195f8de2ae7": {
+    "seen_at": "2026-12-22T14:47:47.964422+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html|bb7f126996d43d3e6961d3a84f7e438cc8fe5d6f89373171ad904b6b7c214b6f": {
+    "seen_at": "2026-12-22T14:47:47.964427+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html|975808c99fbd842992e5766010dea745acd44c3fe2be52553a93a7e36561a6c6": {
+    "seen_at": "2026-12-22T14:47:47.964430+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html|ca2ae9a3dcc2fd401fc1593296ae36037e085e0a285a529231836088d1e65f38": {
+    "seen_at": "2026-12-22T14:47:47.964433+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html|6d140c8b34d3cc9ce50e726864bde0563da09177bc85114bff08fc1b7f66a44d": {
+    "seen_at": "2026-12-22T14:47:47.964436+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html|2df914c20978dab0e6db70c257e47c0246b8afd0f9eb151f778cd3ebbeb58d90": {
+    "seen_at": "2026-12-22T14:47:47.964439+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html|55c31419384182ef88fc75ebd0b97d13efc2f771d1922c0d3855a79375d6acab": {
+    "seen_at": "2026-12-22T14:47:47.964453+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html|a521960d648078ccba396427e516ee3917e6558413a194f12d8d2d43a2c16888": {
+    "seen_at": "2026-12-22T14:47:47.964482+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/game-over-continue|86f99dc56866d3c559e1c4e96db64906031662334e2c302e0946b2cbca019065": {
+    "seen_at": "2026-12-22T14:47:47.964506+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code|262f3a3333a3230cb7797a7850ae5a0a166d2ad78955cab1ed4a34f535be949a": {
+    "seen_at": "2026-12-22T14:47:47.964509+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks|884f455cafee35d9a19f1c01607fc66066a71cc28e2760371a8fa043a329a416": {
+    "seen_at": "2026-12-22T14:47:47.964512+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach|32eb5990070d3a921c7480529f2af562003e1c13ce9605481bd3d4f4223a9c8c": {
+    "seen_at": "2026-12-22T14:47:47.964516+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners|264bba3d5e9f1687962bdaae35d03ff340e010a8556007c471dadb079829783b": {
+    "seen_at": "2026-12-22T14:47:47.964519+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france|92e438c4c7bac300f123594c33bce24e3a8d8fe961b3d3a69c0242bdc98ea726": {
+    "seen_at": "2026-12-22T14:47:47.964522+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense|3e9911cf54a28f1468f844f0720b591722fc910e3b1e643c6c8a31b56fb2f679": {
+    "seen_at": "2026-12-22T14:47:47.964524+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack|6b652b06d54dd9ce91a9b984253b42f0134652a30705d92d110d7b15c6c7446f": {
+    "seen_at": "2026-12-22T14:47:47.964527+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack|b5837e811b59f5ef13956153941e92011d913016dac5c16bde3bc32675c25c66": {
+    "seen_at": "2026-12-22T14:47:47.964530+00:00",
+    "source": "securityweek"
   }
 }
