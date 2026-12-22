@@ -9854,5 +9854,37 @@
   "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access|a84575382bcdcb38dc2383b99c3d40e0ae0af5601fbe21e234d78cc01f179199": {
     "seen_at": "2026-12-21T17:33:54.691844+00:00",
     "source": "rapid7"
+  },
+  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users|8ab6ed924ac156c8755483d0d35baaa298c985c46bac88fea6f6c545563f066b": {
+    "seen_at": "2026-12-22T00:02:02.605096+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding|25bfa249aa22c00f590576ecc867f68d8d270ed2fbd21715b1f61e67e9649697": {
+    "seen_at": "2026-12-22T00:02:02.605116+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies|22b3966857b0abac19afd5cd4d0a3f26ba8d1ad6ebd597ee6d0b54ea0d8b54ef": {
+    "seen_at": "2026-12-22T00:02:02.605121+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info|0e9d2e1dc411b9e066dc49b4754c838fb31d8169e295118ba4e0398b21353254": {
+    "seen_at": "2026-12-22T00:02:02.605127+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html|537fecbe4cfc12c12efe79940249dca199da319bd3b667dcfc84491cb4689cc5": {
+    "seen_at": "2026-12-22T00:02:02.605130+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html|3a64cbe305cbc7d9eb49a7034b8b1e897daaefbc6e02d754fcfdbaf4418cfaea": {
+    "seen_at": "2026-12-22T00:02:02.605134+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html|e64e56eff75a32fe5e757beb719dfaa1b2db117692588a63694a703232fb5d6a": {
+    "seen_at": "2026-12-22T00:02:02.605137+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html|02c7dee5b20548c1d560ab5252c51eb7d98aada87264582f2b6dca3c768a300c": {
+    "seen_at": "2026-12-22T00:02:02.605140+00:00",
+    "source": "thehackernews"
   }
 }
