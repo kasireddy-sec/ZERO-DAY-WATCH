@@ -9986,5 +9986,73 @@
   "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack|b5837e811b59f5ef13956153941e92011d913016dac5c16bde3bc32675c25c66": {
     "seen_at": "2026-12-22T14:47:47.964530+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|2677bc8d56376e204ae266759c91018dd7a7ec44fa560c760e32fc1f20a9bf0f": {
+    "seen_at": "2026-12-22T20:41:06.909974+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|019d23fded39aefe1f67918e8ac2567ff05ba9b83434fb6ae7ee44ab512ffd66": {
+    "seen_at": "2026-12-22T20:41:06.909994+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|99d409127e2df4395ecdfe9503430ffdbda8dec6f15477ce8f30398ea624f2a5": {
+    "seen_at": "2026-12-22T20:41:06.909998+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|119df0f4de9bd447ecb484d6f37f047c34839a53dbd6042a458b27394dee8544": {
+    "seen_at": "2026-12-22T20:41:06.910014+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|c93c8986d56f49cee0f1650eec021cb04b956078f05b6e5b4d0da23459ac81ae": {
+    "seen_at": "2026-12-22T20:41:06.910050+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform|f43e68bda4d40cb7de543f409062fadb39f76ebba61b01a6d8339d3fd7330f6a": {
+    "seen_at": "2026-12-22T20:41:06.910097+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials|7bc1e064f10ea62a4ccacba6bedf942f7bbfd28e662912b7a28a7c89732b2206": {
+    "seen_at": "2026-12-22T20:41:06.910100+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft|86b125aeb2f29438ce00a43c2d483de4250d49a0c65a2f8f6e783f43acd48aca": {
+    "seen_at": "2026-12-22T20:41:06.910102+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html|e7a698a526b7c8e2b156f76cd0300b6688f7868162b5c2fc7e55b68da8971236": {
+    "seen_at": "2026-12-22T20:41:06.910107+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html|9c0b86b64764d5cf979a21facd3d9ee6a56f08235ce7e9edd864f477df79d821": {
+    "seen_at": "2026-12-22T20:41:06.910110+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html|da513d2344c810f063d3c1675d35658c11189d449147552f6faba739cb1675c5": {
+    "seen_at": "2026-12-22T20:41:06.910114+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html|fc426b5f5c6ef5a4b651a2be838257749b60f9b89a2fe7889531f3f9a97f7393": {
+    "seen_at": "2026-12-22T20:41:06.910117+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html|43ecf5c77ad7c364eaaa3bdd7e0fdde78a45dec2298be504497144e943767b20": {
+    "seen_at": "2026-12-22T20:41:06.910126+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html|80b588dadd1a68a5f4f49d78b798bb970d566d167c53200fd409bcdf970a6988": {
+    "seen_at": "2026-12-22T20:41:06.910129+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users|3144c86b57baa474edb4f5e4a8ad3c1c0a747a701113d6921192c5339a23f696": {
+    "seen_at": "2026-12-22T20:41:06.910175+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx|8d90e587586cacdc49ce867d945fe5bb3877260a671f4982cf636ca8e3b3d6d1": {
+    "seen_at": "2026-12-22T20:41:06.910200+00:00",
+    "source": "rapid7"
+  },
+  "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework|15004d2e5cbf42d8e1f056e08ac1f7c3eacb6016fde53a670183b35f56c88efe": {
+    "seen_at": "2026-12-22T20:41:06.910219+00:00",
+    "source": "rapid7"
   }
 }
