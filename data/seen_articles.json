@@ -10054,5 +10054,13 @@
   "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework|15004d2e5cbf42d8e1f056e08ac1f7c3eacb6016fde53a670183b35f56c88efe": {
     "seen_at": "2026-12-22T20:41:06.910219+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog|5982dc1ce1002b006a9e0d0b49251d253f9dc5c90dde21e09a36256a3c450c68": {
+    "seen_at": "2026-12-23T01:01:11.819518+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data|e2a48c5a67818052c3b1ff46100d664cfcbb651b3abd8c0cd0eb78f18c927422": {
+    "seen_at": "2026-12-23T01:01:11.819580+00:00",
+    "source": "bleepingcomputer"
   }
 }
