@@ -10174,5 +10174,69 @@
   "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access|b0cc69f2684bac9692ee761b83f17a985a93ac3b155bf0af0e8c55321993cd75": {
     "seen_at": "2026-12-23T15:04:20.216398+00:00",
     "source": "rapid7"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|66ea4f8669ede7ccec5b00d75f583c43244ab6c66bb8e0aa6b864783cf64fa2c": {
+    "seen_at": "2026-12-23T20:51:12.598329+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|14da6b6dc5efeda0c4a2a3793a5ff63601de7bb58bd3a0710141dedab0b3d100": {
+    "seen_at": "2026-12-23T20:51:12.598344+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|93870d7726e6e3a8a9d1b7e9d38579be62a8a09416bf77cf3cd2d5d72243af4a": {
+    "seen_at": "2026-12-23T20:51:12.598346+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|0d55b2809a632bb5fc715531571b7927cb5ca77dfe94089d04b8a900aa6fad9e": {
+    "seen_at": "2026-12-23T20:51:12.598349+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog|8b76443f37bec0a58350c8c17e1d90fb60e6ffa95c86337248dab6e88b67e2fb": {
+    "seen_at": "2026-12-23T20:51:12.598420+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers|796e5c76e8a3eb58b23ca78c7e7ad86c8bc8c44b1726d42ff3a2c3cc228bf8d2": {
+    "seen_at": "2026-12-23T20:51:12.598460+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems|265c6b585edf66f1897c2ea737aa80e8b9cb67c408817528e209302ae73a8fb7": {
+    "seen_at": "2026-12-23T20:51:12.598463+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards|cdd0cf95eea188b493998de096c96244a58621bc201ac0e89eec8b7e41d614ae": {
+    "seen_at": "2026-12-23T20:51:12.598465+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks|bea109c05b6bfb0b4d22ed6eab4df86187eb36006cd96bbc021f228d36b0045b": {
+    "seen_at": "2026-12-23T20:51:12.598468+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html|4abbb2b00b838cbeb5eb98c2c850869c67d6109608e2ac05174e646f7c91aab0": {
+    "seen_at": "2026-12-23T20:51:12.598471+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html|02186aeaa6ea0402f0c43cafaeb5da09b3be7fe1ef748c83856e3e9fdad72cc0": {
+    "seen_at": "2026-12-23T20:51:12.598474+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html|6cf17ec610828e032e3a972e00d9f818767195123f737ca78cf1dbd346afbade": {
+    "seen_at": "2026-12-23T20:51:12.598476+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html|3e19690b71fbfbfcbdb73115a6af5702015766eb9876429cbfe5fc804593d42b": {
+    "seen_at": "2026-12-23T20:51:12.598479+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html|0c57b7d6838ba94852cacfed37a341eb304e93626045d0183594874e1ca7312e": {
+    "seen_at": "2026-12-23T20:51:12.598482+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html|08e234319534aa6f739ff3027da3bd73d649fe4ffb34e79ef3946a3fb46a0870": {
+    "seen_at": "2026-12-23T20:51:12.598490+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html|91cd03c2534c73a445580123ffc43ed7f4b578467c9538c1973e695285aeb110": {
+    "seen_at": "2026-12-23T20:51:12.598526+00:00",
+    "source": "thehackernews"
   }
 }
