@@ -10062,5 +10062,41 @@
   "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data|e2a48c5a67818052c3b1ff46100d664cfcbb651b3abd8c0cd0eb78f18c927422": {
     "seen_at": "2026-12-23T01:01:11.819580+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records|c8eaa0df4f3cd339cca75bf4465220036005a90ebb4f1b73c47246470fc67cd5": {
+    "seen_at": "2026-12-23T07:03:56.947179+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html|edbd266dd6fbb4db141ef0855e958201c4d1f659fc950c4115f5f6b2bec7c7a6": {
+    "seen_at": "2026-12-23T07:03:56.947207+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html|1da49c971a522692c9cf4eba7db887c9c391b37adf2edb4de33b59a114584afa": {
+    "seen_at": "2026-12-23T07:03:56.947218+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html|ba49a0bcbff30c8ef030aedb5f56c24f60f6ac2d9a98405a1bdbca756d6a36e7": {
+    "seen_at": "2026-12-23T07:03:56.947223+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html|65bf255fb6f538a235e2857185d95365bc5ef8bd77cd00686bb05ff0bd42815a": {
+    "seen_at": "2026-12-23T07:03:56.947237+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks|fdb86fc34906d219879c725382553a6d438e83139b53f5042a217ed68bf6778a": {
+    "seen_at": "2026-12-23T07:03:56.947296+00:00",
+    "source": "securityweek"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-111497|f5ea9fd93af13df20ad2ed60f91c5ad912527d71cae2a8a9a2e2d09cf00d67ab": {
+    "seen_at": "2026-12-23T07:03:56.947392+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/CVE-2026-109618|f3a89cf675023ae74618d1ed619139f923365246b2003da905633020f20a30f6": {
+    "seen_at": "2026-12-23T07:03:56.947399+00:00",
+    "source": "palo_alto"
+  },
+  "https://security.paloaltonetworks.com/PAN-SA-2026-0006|6019c189b6d6787f7a7311efbe31eeec5075a737c7feb89ef08f2ca2695fe2f4": {
+    "seen_at": "2026-12-23T07:03:56.947408+00:00",
+    "source": "palo_alto"
   }
 }
