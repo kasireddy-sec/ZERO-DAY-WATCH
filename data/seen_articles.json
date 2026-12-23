@@ -10098,5 +10098,81 @@
   "https://security.paloaltonetworks.com/PAN-SA-2026-0006|6019c189b6d6787f7a7311efbe31eeec5075a737c7feb89ef08f2ca2695fe2f4": {
     "seen_at": "2026-12-23T07:03:56.947408+00:00",
     "source": "palo_alto"
+  },
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users|8a01f0a5ce160cff96b4246cb63233d440c7b32cbdedfe8afd6cf9f91e9a47fe": {
+    "seen_at": "2026-12-23T15:04:20.216230+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info|8e091f407416b01eef8c698a124a548b20188286ed5a4c278239118e235c0dfc": {
+    "seen_at": "2026-12-23T15:04:20.216248+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks|d137169c96d4071b301f72fc814c9eb7ed342df925aaf1d41bba605ebb894deb": {
+    "seen_at": "2026-12-23T15:04:20.216252+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist|aecd973f956a517b5161ea634ea913f8275cd9d0381bac1014dfdbe67fa42216": {
+    "seen_at": "2026-12-23T15:04:20.216255+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html|118f1ff742f10bd6e3e65502b0317be6c1bbf6fe036daf2a7203dad48dd5d276": {
+    "seen_at": "2026-12-23T15:04:20.216261+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html|5d05dec9bbb3cef70c10fa79b053bd74d5bf0a663bd495522bc1bbac00bb076c": {
+    "seen_at": "2026-12-23T15:04:20.216264+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html|aa40b073bf22ef5e7b018ad44157bf1e3739cbd895d4889429d818f45e378044": {
+    "seen_at": "2026-12-23T15:04:20.216267+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html|d70c87bb73f9d8c212b978ada60f997442db502861c28f85993bc5b1164ef833": {
+    "seen_at": "2026-12-23T15:04:20.216270+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html|fec363ab02051ba2eedd41923216eabbd73ff1a72064f0ceabf056f81ab3d63a": {
+    "seen_at": "2026-12-23T15:04:20.216273+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html|46ad975fec893e0b9fa07585027910186bdac6b90e213bfa255e0fa6397c60d4": {
+    "seen_at": "2026-12-23T15:04:20.216276+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html|02a795d0ef18b5db5c4f6109296ed3196b54f1eed8fed379da992a0bd6bdb819": {
+    "seen_at": "2026-12-23T15:04:20.216279+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html|9e623a393aa13f151ee114d663f195f588b80a2ebb7702dece99d11a82299afa": {
+    "seen_at": "2026-12-23T15:04:20.216283+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html|1816a00e405fc0abc7aa76cef663047ddbf92024f8dcb48c47935ce2fbd88fcd": {
+    "seen_at": "2026-12-23T15:04:20.216350+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe|b2a0d482a02f1032a78289c23d674d8b4f07c15db1c5dc2bf6d2940e4cffc87e": {
+    "seen_at": "2026-12-23T15:04:20.216364+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk|ca38d51b4f8bfcd0899f8c3dd013fc0e5b841129c529a7305e5c0ad6daa2d73a": {
+    "seen_at": "2026-12-23T15:04:20.216367+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day|f3094c9a3567774f4160cbfcc29eaab00c7a5b66957672b73d329163d235ed90": {
+    "seen_at": "2026-12-23T15:04:20.216370+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands|f2b2d7a6fb4404e0d5712cd3b081bfeb250724213479e7711f606e79aff65167": {
+    "seen_at": "2026-12-23T15:04:20.216373+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users|810a81f28ea7dfad4978ce128ca1957c7b2ddd1849359a94b152f19f4742bd4a": {
+    "seen_at": "2026-12-23T15:04:20.216377+00:00",
+    "source": "securityweek"
+  },
+  "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access|b0cc69f2684bac9692ee761b83f17a985a93ac3b155bf0af0e8c55321993cd75": {
+    "seen_at": "2026-12-23T15:04:20.216398+00:00",
+    "source": "rapid7"
   }
 }
