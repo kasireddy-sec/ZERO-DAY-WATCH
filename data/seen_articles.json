@@ -10266,5 +10266,61 @@
   "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner|bd0ca4cb3f9ac81494fbae7fa6ea358961c26c2ccbcd66b79ff0001f27839a81": {
     "seen_at": "2026-12-24T07:42:35.197639+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers|b48307b6fa02d657c241f78e4b68cf29a2205dca02e2eeb944f072049e9f8df7": {
+    "seen_at": "2026-12-24T15:24:52.365758+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks|75311c5ea6382fabdbdc6de091ea9373f22bf9bf70d11a41859be7ea54b92473": {
+    "seen_at": "2026-12-24T15:24:52.365777+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw|e1cbca1f748b9eecdd775f6ea8edfd76119aa3f7749d2daeefb9688f3fd5ff47": {
+    "seen_at": "2026-12-24T15:24:52.365783+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords|5574202c6037b8c4f4ea297ffe429a554624b9ca9b2bd98f7f28171ff4b8587f": {
+    "seen_at": "2026-12-24T15:24:52.365786+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|b0d7c2b312c6117c145fbcf386d4d0606369115dd794659a805f70ff338280fb": {
+    "seen_at": "2026-12-24T15:24:52.365792+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html|c5b961fc763b9163e79675ee1626902f087da59eb7a7bef48cc3a587995724d5": {
+    "seen_at": "2026-12-24T15:24:52.365795+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html|bfedc0a5e5050eccccb9887ef8071785f73df2097e60bb6150c38f95269d7bec": {
+    "seen_at": "2026-12-24T15:24:52.365798+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html|6661ddadda84c36b313e21e59d2c7f299f9b00ec525cfefd98926e6c3d5da83a": {
+    "seen_at": "2026-12-24T15:24:52.365802+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html|64967990b3186ddbfb37dacd949039cae64e0be284d188cd097a4931f3578f88": {
+    "seen_at": "2026-12-24T15:24:52.365807+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days|c61f10eff52db708d4716bbda9a8e6bf3a834db21ddf043896d40dcfd77a6b86": {
+    "seen_at": "2026-12-24T15:24:52.365862+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks|d1a0959dc3de1b65a5c04874c61449bfe3c682b9c87b58ed554af7ded6af80d4": {
+    "seen_at": "2026-12-24T15:24:52.365865+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code|6a6fdb86e69bd021bc6c4bf230746d22fec2cda9edbf1ae5bd4e0febfbf2c7ec": {
+    "seen_at": "2026-12-24T15:24:52.365868+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal|7c59d4d787559ecd98504d076601bd804efd88d0bc4dff287321e045fe991287": {
+    "seen_at": "2026-12-24T15:24:52.365872+00:00",
+    "source": "securityweek"
+  },
+  "https://security.paloaltonetworks.com/PAN-SA-2026-0006|4c1d1739787144c460d6152a6504ba76d27263f36c07556570e155ed5a30e62f": {
+    "seen_at": "2026-12-24T15:24:52.365943+00:00",
+    "source": "palo_alto"
   }
 }
