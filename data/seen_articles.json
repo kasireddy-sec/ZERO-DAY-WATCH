@@ -10242,5 +10242,29 @@
   "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records|579ce8558a7da2c0c123efa5faab7cdb207ca1b2e054495b2fd73c8082ab3323": {
     "seen_at": "2026-12-24T01:09:24.718290+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html|435a690030dc3b5d4ef6d311a56786381e3bbf03d5431170c249d35be71b9631": {
+    "seen_at": "2026-12-24T07:42:35.197551+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html|931d82d233e8491933b4bbfe99585f196906f12d4e5f3fa122b511d68bd99e2e": {
+    "seen_at": "2026-12-24T07:42:35.197571+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html|78c2f75f0927782e7afe4c883bef99cc57450dcb3d6e67779f56d65daa88a719": {
+    "seen_at": "2026-12-24T07:42:35.197577+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html|e79064dfb03563f1d3cf6ee0175f4200b2c85ee277af9bcdd81e678456791f44": {
+    "seen_at": "2026-12-24T07:42:35.197581+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html|97a42b925d765f19b1bd1359fd3dc8a94cf8c329bb9473e01dc1315a2a15c7a6": {
+    "seen_at": "2026-12-24T07:42:35.197598+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner|bd0ca4cb3f9ac81494fbae7fa6ea358961c26c2ccbcd66b79ff0001f27839a81": {
+    "seen_at": "2026-12-24T07:42:35.197639+00:00",
+    "source": "securityweek"
   }
 }
