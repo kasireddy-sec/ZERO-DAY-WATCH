@@ -10322,5 +10322,17 @@
   "https://security.paloaltonetworks.com/PAN-SA-2026-0006|4c1d1739787144c460d6152a6504ba76d27263f36c07556570e155ed5a30e62f": {
     "seen_at": "2026-12-24T15:24:52.365943+00:00",
     "source": "palo_alto"
+  },
+  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people|6d6958b0853438a1217681142e2940414f31f6e8094b4e50bbcc2756063e5af3": {
+    "seen_at": "2026-12-24T20:47:23.787310+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html|8ef933f188c01332553737cfcdf8f2afe260520fcf6787f6afc127e6c6b6804c": {
+    "seen_at": "2026-12-24T20:47:23.787333+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|39f95f96bad114f120fa170745be85f30d32a165d244c943c25b7d584d598e6e": {
+    "seen_at": "2026-12-24T20:47:23.787337+00:00",
+    "source": "thehackernews"
   }
 }
