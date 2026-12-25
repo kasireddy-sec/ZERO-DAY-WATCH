@@ -10334,5 +10334,41 @@
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|39f95f96bad114f120fa170745be85f30d32a165d244c943c25b7d584d598e6e": {
     "seen_at": "2026-12-24T20:47:23.787337+00:00",
     "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html|89e5903c5a9087333e6d091c74d79bbcbf25a9409c506f45c7a5251e285d6cdf": {
+    "seen_at": "2026-12-25T07:54:14.315606+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html|35d2eee0730825f979247ce181d0211ae06ce77d0c90de4bb3f245c2c71be4e5": {
+    "seen_at": "2026-12-25T07:54:14.315627+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html|9efe440a827341299cd502ff9c5e68bdaddf717082885c2fe29d30c32041ac78": {
+    "seen_at": "2026-12-25T07:54:14.315631+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html|3ff60dc279e96d2d9f434f4f5914c0cbcd312acb2192901a7ead2afa61e067e0": {
+    "seen_at": "2026-12-25T07:54:14.315634+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|2a423dd9451cfd6b2233aaebf2a98ff8e4788973eaa698103e7875ab121c04c0": {
+    "seen_at": "2026-12-25T07:54:14.315637+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html|acd9cb8cf533dc28c75a60b58caac2d13dd83ad5afa1a3fc5b4eed8ae7251cb7": {
+    "seen_at": "2026-12-25T07:54:14.315646+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html|054b11d350a7d1bd512b3d99dce10976888c883e9b80f6d8cfbdf67410e7692c": {
+    "seen_at": "2026-12-25T07:54:14.315675+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html|ef4280e2230ac6303dc2d01d7d739a04876b10c2b2c295c1d0c697ccf313f9e6": {
+    "seen_at": "2026-12-25T07:54:14.315679+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html|4697c8d15c180d8dc3ce27fd9f420ddc520c4d2df73f51a14df211ded57928ba": {
+    "seen_at": "2026-12-25T07:54:14.315687+00:00",
+    "source": "thehackernews"
   }
 }
