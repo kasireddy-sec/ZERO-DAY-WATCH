@@ -10390,5 +10390,25 @@
   "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw|e667a7bb189716c7d1d2694a9324bbb324416d5b55569931e1289b99f77f6589": {
     "seen_at": "2026-12-25T15:28:15.371521+00:00",
     "source": "securityweek"
+  },
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html|9d68025694749c59605230684a6ad644b60a821e40ffc48b9e935e587ab248b3": {
+    "seen_at": "2026-12-25T20:46:49.349162+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html|48d8e868d31cc794857ae8c5421f0c750e581a83ac80cb286ccd378b2b112912": {
+    "seen_at": "2026-12-25T20:46:49.349198+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html|a89c916e05ea2784ef3e524fe591719c4fad442b21e0eac09fcbed5cd4d9dd71": {
+    "seen_at": "2026-12-25T20:46:49.349202+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html|1c6bab7e225c8f6f654f59e1677773bbd2705297e45cfe147c568772e047c552": {
+    "seen_at": "2026-12-25T20:46:49.349209+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|d8a77eb3b6c89e638d11bc1c258f66b9cf5a1a6feebde719461a74a157435ac7": {
+    "seen_at": "2026-12-25T20:46:49.349213+00:00",
+    "source": "thehackernews"
   }
 }
