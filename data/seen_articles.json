@@ -10370,5 +10370,25 @@
   "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html|4697c8d15c180d8dc3ce27fd9f420ddc520c4d2df73f51a14df211ded57928ba": {
     "seen_at": "2026-12-25T07:54:14.315687+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux|81767d89cc14d4164bd680dfaa3ec350f18c584303ddbcb1104c6f558489da22": {
+    "seen_at": "2026-12-25T15:28:15.371424+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html|20634d82cbb24b64e860601f5238b0a310546a71db473f1e9241f5cfe5acfd76": {
+    "seen_at": "2026-12-25T15:28:15.371447+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html|fb9a2c5f7b42a8e7e410860b8a7a032bd6bd5ef7728c19374b892cea07ad0411": {
+    "seen_at": "2026-12-25T15:28:15.371452+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|68c506bd0a6410cec5898393eff16c20e674d2fd9dfede00f04d0a4aed3e286e": {
+    "seen_at": "2026-12-25T15:28:15.371462+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw|e667a7bb189716c7d1d2694a9324bbb324416d5b55569931e1289b99f77f6589": {
+    "seen_at": "2026-12-25T15:28:15.371521+00:00",
+    "source": "securityweek"
   }
 }
