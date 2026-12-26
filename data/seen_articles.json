@@ -10430,5 +10430,17 @@
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|e90c97e87e11571f2d62a26f970a1710309b848b522befb3b6fb1115e4d64847": {
     "seen_at": "2026-12-26T14:01:14.997626+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack|d8b3da7c4c670ca75969cf7105992f20c2c6d6d1e8575921746c9e04bfa1f1da": {
+    "seen_at": "2026-12-26T18:46:10.195380+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals|f34a01c1c5709a4106bed046d03f8a56d984c46561b69fb723aa12ea7060b0cd": {
+    "seen_at": "2026-12-26T18:46:10.195399+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51|5e0aa7dc6fdd59320b0f51992320eb13852106779a9300aa9a30a408f67ac528": {
+    "seen_at": "2026-12-26T18:46:10.195404+00:00",
+    "source": "bleepingcomputer"
   }
 }
