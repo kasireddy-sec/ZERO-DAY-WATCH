@@ -10414,5 +10414,9 @@
   "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html|7fd8de42406f8bcc8657db9fdcb14ce3d0d2df7d0ce196f68cd4a5fb20b614e6": {
     "seen_at": "2026-12-26T00:53:53.153852+00:00",
     "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html|b8c0772a12361c26b4d7a9f9aeb8aaf77d418eb615a7112bccf3d0e054fc33b9": {
+    "seen_at": "2026-12-26T06:58:31.918253+00:00",
+    "source": "thehackernews"
   }
 }
