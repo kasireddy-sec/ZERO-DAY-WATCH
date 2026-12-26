@@ -10418,5 +10418,17 @@
   "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html|b8c0772a12361c26b4d7a9f9aeb8aaf77d418eb615a7112bccf3d0e054fc33b9": {
     "seen_at": "2026-12-26T06:58:31.918253+00:00",
     "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html|43d8a089a5e8173bbcb2729d3ac46334cdac69307698df0349f0a8d0de00a940": {
+    "seen_at": "2026-12-26T14:01:14.997586+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html|04d95602e95e012f3e18a5eb61bd3294218737c0252e797fe8240a25a92ffc2b": {
+    "seen_at": "2026-12-26T14:01:14.997613+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html|e90c97e87e11571f2d62a26f970a1710309b848b522befb3b6fb1115e4d64847": {
+    "seen_at": "2026-12-26T14:01:14.997626+00:00",
+    "source": "thehackernews"
   }
 }
