@@ -10450,5 +10450,33 @@
   "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers|e87c2f4fb7d8fc75b10a9338be56865eaeedb385a42dafcbdaf94a15fc14b9b4": {
     "seen_at": "2026-12-27T20:54:46.960626+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html|cf8e3976323bc4adb8cca775eb4e560edefb96838bd0c7069f30d70c1c22715f": {
+    "seen_at": "2026-12-28T07:43:21.864705+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html|5717c320726116aa39ac941508b7cee226aca414ed0925196a2904dffdda5e39": {
+    "seen_at": "2026-12-28T07:43:21.864726+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html|067e9918d394d809a1ef9a3922e3abd147ae7d69766f178946aa418fb9c3404f": {
+    "seen_at": "2026-12-28T07:43:21.864730+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html|c6c1b922ee0ac4610132ec136b7fc260b1317579e9062a874cc72f8d30b65ccb": {
+    "seen_at": "2026-12-28T07:43:21.864733+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html|0ac21947f680073536e98432ce3acc7fcd8ae03be6d0d4b0ac110ccaeb63ef9a": {
+    "seen_at": "2026-12-28T07:43:21.864736+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks|c9b67958f9e2a1a7428221179c702f6f1598b67bc446bf077f064b2443fe3f2a": {
+    "seen_at": "2026-12-28T07:43:21.864801+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026|9ca7a28cd6ca8b7a76d61c7151587a81fa82a9d406db1843ab43ed29e0f93f36": {
+    "seen_at": "2026-12-28T07:43:21.864803+00:00",
+    "source": "securityweek"
   }
 }
