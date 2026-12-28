@@ -10478,5 +10478,61 @@
   "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026|9ca7a28cd6ca8b7a76d61c7151587a81fa82a9d406db1843ab43ed29e0f93f36": {
     "seen_at": "2026-12-28T07:43:21.864803+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach|399e80dfb1763a5f958ded81bfed524534ffa6673d72eb7cd984b70d10279d7a": {
+    "seen_at": "2026-12-28T18:31:41.456081+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash|fa93b6d70081da92dc56f089ac1bb293407134552c46f3b1998c5b6ea8ba866b": {
+    "seen_at": "2026-12-28T18:31:41.456127+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january|72e1248b1ba5bd2874fc03a36c1c1ed0937d971ec0122f23d0dd4b1f1270f74d": {
+    "seen_at": "2026-12-28T18:31:41.456132+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions|43d27f9b9196447b5b1e2afcde0110cc7e5ad3294309beb95edba1fd264a9f1c": {
+    "seen_at": "2026-12-28T18:31:41.456135+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack|dc784ec811ae2d0e398fb284070cb90bd4b8ce572bd2b8fc1c96e751cd196116": {
+    "seen_at": "2026-12-28T18:31:41.456139+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html|849fef55083227fb46566d40352a376cd074eeb2617001d7c31832cf3ad5d777": {
+    "seen_at": "2026-12-28T18:31:41.456142+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html|154806f756461c6abd4a70b51e63354b104c40056ba8865f76b7ab8fca9482e4": {
+    "seen_at": "2026-12-28T18:31:41.456145+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html|287b40fe4075555c30f3c46c118034b5f0688813f38ecf69e70ca17553627365": {
+    "seen_at": "2026-12-28T18:31:41.456148+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html|8f810a12349c0060ed288a5069158e85e74cf96fc912e0338f9fb5524c03d8cf": {
+    "seen_at": "2026-12-28T18:31:41.456151+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html|56d144f6fe37aaa9e396a41b06bf32099d7c9d27a173929d29580a63e3bc9579": {
+    "seen_at": "2026-12-28T18:31:41.456153+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users|20444e2835b92f0d41c703bbfb4a87dec03d30bc1da98d55734bedb6c7bddaf7": {
+    "seen_at": "2026-12-28T18:31:41.456215+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack|763c002282794af5ec68a71a5998bffad4f2190a81cf0d8107a48caaab3a3a60": {
+    "seen_at": "2026-12-28T18:31:41.456218+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage|c4b81044999a99e613654af7195f8b4494a107d5acbee19516182f6394b87b56": {
+    "seen_at": "2026-12-28T18:31:41.456221+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns|c536f2bb97d82977674e7b1cb3debf7042ea97fc673f8bbc38dc05cecad8cbbc": {
+    "seen_at": "2026-12-28T18:31:41.456224+00:00",
+    "source": "securityweek"
   }
 }
