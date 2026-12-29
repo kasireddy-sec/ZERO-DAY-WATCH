@@ -10618,5 +10618,77 @@
   "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack|bd4951f5cfedf27af629fa5a3b4caa2d8d218a4c215dae4547ade345efdcd8aa": {
     "seen_at": "2026-12-29T09:52:12.287987+00:00",
     "source": "securityweek"
+  },
+  "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks|5286a7aa591a61024b3d8cd6c28d76291e7f4bab99eb1e7b2332d7ac5c23e223": {
+    "seen_at": "2026-12-29T17:43:06.630932+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach|425392df6e7abaeeb3cb6a4f41b52d3981c5f4b83ee3e2a2e9b2e187bee7a97b": {
+    "seen_at": "2026-12-29T17:43:06.630951+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users|575d68e7ff3deff0056786078ff352dd4099faa035df1f03a80444c42100ec51": {
+    "seen_at": "2026-12-29T17:43:06.630955+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach|baa26e7d50812bd0d41d75faf54d65b360e50c9e977c5d2954344e8dbe7ec6a3": {
+    "seen_at": "2026-12-29T17:43:06.630958+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones|c0ea106eccc3b3a4057f2e49deb6300b4d628edf722c18ffe9eeba7cb2f3c8b6": {
+    "seen_at": "2026-12-29T17:43:06.630962+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html|4bfab39e671b6138db5c8ebf04bf2fff3f04d75362e3ca4631a81c4fff08c3b4": {
+    "seen_at": "2026-12-29T17:43:06.630964+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html|6cbface6a9ad3594072f53c86f72dd0b7a0caa657367d9f52f3abfd15aca5708": {
+    "seen_at": "2026-12-29T17:43:06.630968+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html|1baffa845a6b34470d027eaf8e32a769ff5eb7cd2099172771d686dd1a22b076": {
+    "seen_at": "2026-12-29T17:43:06.630971+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html|cbad8fc9e6def0a63097fc9e05e9094792d583b8aa5920cfe836bcdbb7d7bc7a": {
+    "seen_at": "2026-12-29T17:43:06.630974+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html|c4a7a99b8e10932dea976f60384af45be33b46b66ad5013e357e4de04a7f38fc": {
+    "seen_at": "2026-12-29T17:43:06.630977+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html|442380dd1eaf683a6299efffb55ac46b6415d519d35095165b3b1bca0fd618e0": {
+    "seen_at": "2026-12-29T17:43:06.630981+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html|f7a8aad62dd5121c77c52d2545a55c6daa1f7d8f663e8065af2087274a2a74aa": {
+    "seen_at": "2026-12-29T17:43:06.630984+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html|7c099da4b1276db98d3ff368088b67b6243894777946d0e55994d0f8c5200c6c": {
+    "seen_at": "2026-12-29T17:43:06.630999+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html|70e7d1f31c94125d634655f30ec64393f478f11dcf60f4b3be8b9a759881a7e1": {
+    "seen_at": "2026-12-29T17:43:06.631032+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos|830446d989c24700fffebe7cf804ff523650addc47e79cd99b37ecf66f00dc8b": {
+    "seen_at": "2026-12-29T17:43:06.631043+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack|c9c60f63b182153402830b732101e81bc1c3f9916a535fe35a6cae10004925d8": {
+    "seen_at": "2026-12-29T17:43:06.631047+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability|e46635541c3698c08489a011207b08c0b1ee253667b415baee64ba85b021123e": {
+    "seen_at": "2026-12-29T17:43:06.631049+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure|82232fad4fa84eb7fc4f6ce8a87a3d95f18df9af9fbb649ea0650f2fc6edc381": {
+    "seen_at": "2026-12-29T17:43:06.631052+00:00",
+    "source": "securityweek"
   }
 }
