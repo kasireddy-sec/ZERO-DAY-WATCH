@@ -10562,5 +10562,61 @@
   "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks|4bc609bf0c40d65574a5e86af5ea68de70b0357c491db6fea4b5c147599ddf81": {
     "seen_at": "2026-12-29T02:09:59.528801+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks|caf60927cad372f14457b7deb1cb95f0d873806cc4478c37e23d9743a3bea880": {
+    "seen_at": "2026-12-29T09:52:12.287871+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach|660478df28e538cba7451606147409bf4a72966407a87e7fe498d7a740f00fc5": {
+    "seen_at": "2026-12-29T09:52:12.287888+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html|296f2e4124cb8545ffd3b3ef94f336051ca5e48ecbe60c52c3b48b2e6905fe99": {
+    "seen_at": "2026-12-29T09:52:12.287898+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html|de20293da8cc5713c38057ec8ff8f114fef2927113f4a54cf9c84f402a640b1b": {
+    "seen_at": "2026-12-29T09:52:12.287901+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html|2e53d14a806b33b4d3166b54adec1a4c2bf9af8d18631bbbdcc838e93390cad3": {
+    "seen_at": "2026-12-29T09:52:12.287905+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html|c8f63b945da6c617711a47b226ae63fd0e7bbe388a908b4857dc5618988b2d7a": {
+    "seen_at": "2026-12-29T09:52:12.287908+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html|5b7eca371f633b5c85a15a99ce640d1cede8b50e62197511805a91e437b7a552": {
+    "seen_at": "2026-12-29T09:52:12.287911+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html|533c6570d0e8cf743266a7ceea902402000701d0f810a6f10306907444e8d8bd": {
+    "seen_at": "2026-12-29T09:52:12.287915+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html|e91215ce39f1b07cd4e5d30b2bd02790fd80ce54dfbf7a82a80b034ab6c40fcb": {
+    "seen_at": "2026-12-29T09:52:12.287918+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html|50c3e36e68c8f0cc49fcc4652ce1747687c73a57d1b0ebe6d840441599caff7d": {
+    "seen_at": "2026-12-29T09:52:12.287921+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html|a574baa6e7dc6bcec52bd95560360d61e2637f56721f73922a4b8854a68a8e55": {
+    "seen_at": "2026-12-29T09:52:12.287927+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html|93e4092f28b744e8753bfc0424dd3d6f272a46df19c2be85f26072e0e74fbc19": {
+    "seen_at": "2026-12-29T09:52:12.287942+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days|495a50739dabba39658490043b1fbd0cf86fe8565e3319cd59eff66fff8ae6ba": {
+    "seen_at": "2026-12-29T09:52:12.287984+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack|bd4951f5cfedf27af629fa5a3b4caa2d8d218a4c215dae4547ade345efdcd8aa": {
+    "seen_at": "2026-12-29T09:52:12.287987+00:00",
+    "source": "securityweek"
   }
 }
