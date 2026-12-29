@@ -10534,5 +10534,33 @@
   "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns|c536f2bb97d82977674e7b1cb3debf7042ea97fc673f8bbc38dc05cecad8cbbc": {
     "seen_at": "2026-12-28T18:31:41.456224+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|3b85ebc3596b51851c64d49dc3493e394870e279aef3999bddc6772e813fb6c7": {
+    "seen_at": "2026-12-29T02:09:59.528668+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|4a6d0264b5e291ca4c5e7f4f64ce9eb7f704cb3bfa6cb9af60277d2549e8a6a4": {
+    "seen_at": "2026-12-29T02:09:59.528685+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|f8d53e80557ba5034a42a8d941715da917a23eda2d3f38efef92f97c9a58ad73": {
+    "seen_at": "2026-12-29T02:09:59.528690+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog|0e9e620f46897cb4dbbc7ba969c85b925127cf5b3e74be19f586fded25cc97ef": {
+    "seen_at": "2026-12-29T02:09:59.528753+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach|41fa25634892610b118687edfba34fba16df0f650db5a7e6733dfbbaf634bbb9": {
+    "seen_at": "2026-12-29T02:09:59.528794+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage|754ae1c4647b41602050e2eba330024fd58bacec6ea05def94c3e3b0d0f6bbe4": {
+    "seen_at": "2026-12-29T02:09:59.528798+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks|4bc609bf0c40d65574a5e86af5ea68de70b0357c491db6fea4b5c147599ddf81": {
+    "seen_at": "2026-12-29T02:09:59.528801+00:00",
+    "source": "bleepingcomputer"
   }
 }
