@@ -10690,5 +10690,37 @@
   "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure|82232fad4fa84eb7fc4f6ce8a87a3d95f18df9af9fbb649ea0650f2fc6edc381": {
     "seen_at": "2026-12-29T17:43:06.631052+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|315e02c7ef34eac3e5e54a85c2024ab62ad636ca73873fb028bbb9bd331079d9": {
+    "seen_at": "2026-12-29T23:04:21.562685+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|0a4dd3163ec75c1f863a2b2cb319691fc0470eed9b78e75574c17f7ae19dc4a1": {
+    "seen_at": "2026-12-29T23:04:21.562706+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|afe571b56c00eba775f8f1db8d7b6e380302c780854954eedd85bb86d97d6d43": {
+    "seen_at": "2026-12-29T23:04:21.562711+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|5454042b2deedd97cda446101db74fd6749a972074b4670b741b8634c4219b3e": {
+    "seen_at": "2026-12-29T23:04:21.562714+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog|4b2c491de400e8d6f754d8d44a5fe355a19e783057740f5b14fc1362cd392077": {
+    "seen_at": "2026-12-29T23:04:21.562784+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks|75c2e85d55bd947ff475a6f936e350ba39c772c4bd4730a8cf09938e9d0113a7": {
+    "seen_at": "2026-12-29T23:04:21.562832+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent|7797426b45cd4fca2f36727376c50cfadf81939998a6441078e0ee7ab2f0f188": {
+    "seen_at": "2026-12-29T23:04:21.562837+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code|97d4c68a5066d182a229cb6b17435faf4d62a825d18739ac541200e37ef58edb": {
+    "seen_at": "2026-12-29T23:04:21.562915+00:00",
+    "source": "securityweek"
   }
 }
