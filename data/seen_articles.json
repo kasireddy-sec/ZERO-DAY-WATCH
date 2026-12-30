@@ -10722,5 +10722,17 @@
   "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code|97d4c68a5066d182a229cb6b17435faf4d62a825d18739ac541200e37ef58edb": {
     "seen_at": "2026-12-29T23:04:21.562915+00:00",
     "source": "securityweek"
+  },
+  "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html|32bbcf3fbe446322a85be33e37b9ef13810d787656dc4f93e0045b67cc10048e": {
+    "seen_at": "2026-12-30T03:38:38.446239+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html|d487751172a1c508d4026fa13348bb369d85ce0f8a14fb33bacb5c7d9366da86": {
+    "seen_at": "2026-12-30T03:38:38.446260+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html|d684a44ab916876691e894cb0cf122eade02e67bb9e9965586ccd5bf1ee49c81": {
+    "seen_at": "2026-12-30T03:38:38.446265+00:00",
+    "source": "thehackernews"
   }
 }
