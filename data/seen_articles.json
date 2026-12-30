@@ -10734,5 +10734,41 @@
   "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html|d684a44ab916876691e894cb0cf122eade02e67bb9e9965586ccd5bf1ee49c81": {
     "seen_at": "2026-12-30T03:38:38.446265+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers|484f258e523196bd2cd34a9a06154f62e8eb49595b696f6c5d85c4cc7cd45dd9": {
+    "seen_at": "2026-12-30T11:32:39.852400+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls|79539ef70a1dedc0c0eaee4a2b68eafddadd3d2dec79c659677fdb9e1e7664d9": {
+    "seen_at": "2026-12-30T11:32:39.852418+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html|059c830a4ebe7bffb7f816272b102a2222ecf7ce69eb14e9a38e88ec1db7ec80": {
+    "seen_at": "2026-12-30T11:32:39.852425+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html|31d4ddc1d7032a0590f9cb786c6023272d0a30f518a1d647f5b26ed5a64c37f6": {
+    "seen_at": "2026-12-30T11:32:39.852428+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html|700b80a0b122367a861e296c5e4dd45a8c603c48041d1cba533e4f0e1226e1dd": {
+    "seen_at": "2026-12-30T11:32:39.852451+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people|7a1ee1be74ff52f4680aeb24c227834bf83fff7135ce833458e0e137118cd664": {
+    "seen_at": "2026-12-30T11:32:39.852489+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december|90204893a09fe69686d7f4c13398c0001d39d79463538cbe273b27a8ed308ceb": {
+    "seen_at": "2026-12-30T11:32:39.852492+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks|668106572941d8de972748b40b907472a2ab4bfc70cdb202cebfa9614f7eb705": {
+    "seen_at": "2026-12-30T11:32:39.852495+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people|bd386e52a441efc17d00a401d4a6696df99474c2b11c70ec6add3fa340d88c30": {
+    "seen_at": "2026-12-30T11:32:39.852498+00:00",
+    "source": "securityweek"
   }
 }
