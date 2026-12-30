@@ -10770,5 +10770,73 @@
   "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people|bd386e52a441efc17d00a401d4a6696df99474c2b11c70ec6add3fa340d88c30": {
     "seen_at": "2026-12-30T11:32:39.852498+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|225c23fcb9abb740a5bdc6182c1e613648fd7bb2247221f7f97b097baac6de7a": {
+    "seen_at": "2026-12-30T19:01:10.692983+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|13db4a280465f18cf12fddc7107715a71fab01b9db5dc698b57ef934adca2c10": {
+    "seen_at": "2026-12-30T19:01:10.693000+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|d8e9d7c587c52bb15627dfd76edfa293374024764b06043a5e215254c293b7e9": {
+    "seen_at": "2026-12-30T19:01:10.693004+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|cdab77c52d7929b934b42d7b0058cd08077761992ea039a96693ef8a30696592": {
+    "seen_at": "2026-12-30T19:01:10.693008+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|edf59da8bc3345e59f12d1b80ee29bf904e8e969f9bee350e452109c915b4d6d": {
+    "seen_at": "2026-12-30T19:01:10.693012+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|f81b251660eb2e2f1df6efe5124bceeed5eaed7e44d446f9d49eae1e3179db88": {
+    "seen_at": "2026-12-30T19:01:10.693014+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|d516b27039dbbca0ef2293129ce5bb26eae3cbaf1f5423d91861cdbe5f51e2cd": {
+    "seen_at": "2026-12-30T19:01:10.693017+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|1a517a1744122613296548c68cb77517d2335b2d1399641b4e6f36d1b09b603b": {
+    "seen_at": "2026-12-30T19:01:10.693020+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data|a76e3034e82f34a78dfdcae010859b45e72b6be6b413735d79afc8b96ac0990c": {
+    "seen_at": "2026-12-30T19:01:10.693125+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes|8536a08bb5f4efdc1485a3ed31b3c6ea156496f59d59d2148c2e29a01d6b1dd4": {
+    "seen_at": "2026-12-30T19:01:10.693128+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials|da26b7a248649c247bfd3c40776867f330247cf9c37155174bb4849707610db7": {
+    "seen_at": "2026-12-30T19:01:10.693131+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough|78f46376da7fe44a955810b9f5595c1ff272a0ac4648ebbb5cc2343e9594ad30": {
+    "seen_at": "2026-12-30T19:01:10.693135+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros|4a6bec3296c6411963739a151a9e4397820b0d8caaeea76eef618a20b6af9eaa": {
+    "seen_at": "2026-12-30T19:01:10.693138+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html|5cc2bea08d7813997799a7a6fa03fc3429cc2071910d80d0befbb41cb68cb354": {
+    "seen_at": "2026-12-30T19:01:10.693141+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html|977089fefca6ca834ee404eb457ab5f09d73405102986d08936d6b40b256a5c3": {
+    "seen_at": "2026-12-30T19:01:10.693143+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html|2cad67d3e9f69b88f25b2cc8d09815e9dbd5ffde2570c208dcbafddf8c5157a5": {
+    "seen_at": "2026-12-30T19:01:10.693147+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities|b3f2cca131be2f278912fa4d573660a6396af5a3d8a80a151fc09e9c077ac446": {
+    "seen_at": "2026-12-30T19:01:10.693203+00:00",
+    "source": "securityweek"
   }
 }
