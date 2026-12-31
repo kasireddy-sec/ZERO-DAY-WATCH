@@ -10846,5 +10846,21 @@
   "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography|f3224a17354d5aba00d30e50c31023e55c08888e0f5d10f7ce7ffce7dbc86810": {
     "seen_at": "2026-12-31T00:26:04.668379+00:00",
     "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html|6d340250e402f0170440425d606a8c7f74bc3144276a9e38a1a98ea5277a7789": {
+    "seen_at": "2026-12-31T07:02:56.447447+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html|05d1c6be30ed69156673fe4c50016b893dda7e81a003b8904d707c8e23ad783a": {
+    "seen_at": "2026-12-31T07:02:56.447468+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html|d196794525d91735792109f575f3b7092caac292dbdff9cbd1311925f90b5996": {
+    "seen_at": "2026-12-31T07:02:56.447471+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html|21ddd85d00383340de5f4d559006aceec43d0242f8600e38ddd0ec4a58b1b484": {
+    "seen_at": "2026-12-31T07:02:56.447477+00:00",
+    "source": "thehackernews"
   }
 }
