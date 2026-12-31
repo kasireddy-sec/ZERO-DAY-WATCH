@@ -10918,5 +10918,33 @@
   "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries|8d58df88d88954c6b9cde8ff4e9ac82771a13519f61d0558023bd5bd1967cb59": {
     "seen_at": "2026-12-31T15:36:51.749510+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|20887928a1c490e311205e8b1acbb39c5e49b1382e8c1a677e67426ecd9640b1": {
+    "seen_at": "2026-12-31T21:43:18.974611+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog|4d2cbcf0e606844d7ef2322df10c0e3d0968ac1c11fff799bdf480ab739bc417": {
+    "seen_at": "2026-12-31T21:43:18.974705+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks|2ca34ee135b72a5dc9a869572f2ec8fa9f059768886504143f3256235dc54f9c": {
+    "seen_at": "2026-12-31T21:43:18.974738+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach|c95238b30fcbc220653290e0d7755349b27cbb3980dc212cfe5a783c1b7291da": {
+    "seen_at": "2026-12-31T21:43:18.974741+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests|addcdd634191cd2553f1a11ade1eaf9ff094fc007d8a5938a63cf1d50724e89d": {
+    "seen_at": "2026-12-31T21:43:18.974743+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html|b94e524d9b85d264aa8c02482a3d7fe60b7ff0cd420497dd692e9da373f4c7a9": {
+    "seen_at": "2026-12-31T21:43:18.974748+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people|f627fd0ef849de5bf10fc8651b892809c67bd8dc7ba8be360879b1b4f303a82f": {
+    "seen_at": "2026-12-31T21:43:18.974801+00:00",
+    "source": "securityweek"
   }
 }
