@@ -10838,5 +10838,13 @@
   "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities|b3f2cca131be2f278912fa4d573660a6396af5a3d8a80a151fc09e9c077ac446": {
     "seen_at": "2026-12-30T19:01:10.693203+00:00",
     "source": "securityweek"
+  },
+  "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog|8896688c6fba64c26a50d17039217998a4935f01a91dec63aeb67493cf4db8d6": {
+    "seen_at": "2026-12-31T00:26:04.668315+00:00",
+    "source": "cisa_alerts"
+  },
+  "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography|f3224a17354d5aba00d30e50c31023e55c08888e0f5d10f7ce7ffce7dbc86810": {
+    "seen_at": "2026-12-31T00:26:04.668379+00:00",
+    "source": "bleepingcomputer"
   }
 }
