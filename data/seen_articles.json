@@ -10862,5 +10862,61 @@
   "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html|21ddd85d00383340de5f4d559006aceec43d0242f8600e38ddd0ec4a58b1b484": {
     "seen_at": "2026-12-31T07:02:56.447477+00:00",
     "source": "thehackernews"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|f31904493a4491d5fbf52bf1b093ac5655845326f6519d53b5acf59ec8152a70": {
+    "seen_at": "2026-12-31T15:36:51.749264+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json|d43f2719b9c87ad8d0ff1242b3b1e6fda52809f1cb8db6d867bd838dc8c03832": {
+    "seen_at": "2026-12-31T15:36:51.749284+00:00",
+    "source": "cisa_kev"
+  },
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts|be647cb7dd904d46ab18e8f65cffb776a1d0ed83469403c1f97046b7717fb0ec": {
+    "seen_at": "2026-12-31T15:36:51.749386+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened|cfebddd84effea9d1cbcd4466d1b939bc0d3ff14c67c5a3583fd3875d13e329b": {
+    "seen_at": "2026-12-31T15:36:51.749390+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html|585080e3efc2611b3e59dce48af3e2e5b58ae614bf06c7f14289c7cf76d7babe": {
+    "seen_at": "2026-12-31T15:36:51.749397+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html|d0a2f73c0aa32f1f2e3e016f365992afeb1b11d4067f8015ac9c7f64610456f0": {
+    "seen_at": "2026-12-31T15:36:51.749400+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html|5e221c9a5dbfe2401ba69259ee9a56b00f4ada17d57d3f0eb90d34da4751f414": {
+    "seen_at": "2026-12-31T15:36:51.749404+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html|3bc8c9ee1ddbc44ed8a6de102f1790151c7eeb25b2bf1bc14f98fcb64b36abf1": {
+    "seen_at": "2026-12-31T15:36:51.749407+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html|ac2b61a43623f81dcfb92b9c6d93222b1175b02a7eed143ebd8f85ec75e2d91d": {
+    "seen_at": "2026-12-31T15:36:51.749413+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html|77a49d0e09bf2292a393333f7e10adf29222578c9892d7f02897dd32055f7cd4": {
+    "seen_at": "2026-12-31T15:36:51.749426+00:00",
+    "source": "thehackernews"
+  },
+  "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor|d6031ec08a72de9950fc7e4a6ecc5631a8200d7d0b7a84ac027fce8916227b65": {
+    "seen_at": "2026-12-31T15:36:51.749497+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months|2af6ef90f4763ff81592296a6544fc44494c5d16f2b6fd55726a05e92439dfd1": {
+    "seen_at": "2026-12-31T15:36:51.749501+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack|a6af75a6c0985c544b711934ff15ea60936eb0e4cd96d341a137bf9d0fe89eda": {
+    "seen_at": "2026-12-31T15:36:51.749506+00:00",
+    "source": "securityweek"
+  },
+  "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries|8d58df88d88954c6b9cde8ff4e9ac82771a13519f61d0558023bd5bd1967cb59": {
+    "seen_at": "2026-12-31T15:36:51.749510+00:00",
+    "source": "securityweek"
   }
 }
