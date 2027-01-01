@@ -10950,5 +10950,37 @@
   "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html|bb1ebc1fa221ba34ece13385b0e638a2cdf612b69e4726b1b2101f3dcfd7861a": {
     "seen_at": "2027-01-01T02:25:40.161151+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks|73f3caa82c8b1c4d740b51a7b0138876dbd04759dee340b7921a29b5343d63ef": {
+    "seen_at": "2027-01-01T10:01:18.717831+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach|4c801c2ec12851f48449fb79450e97f3277cb555380429547e073a6a844c1665": {
+    "seen_at": "2027-01-01T10:01:18.717852+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests|598ea0ec4c2b769ae5009a8e65d6bbe9aaa75ee61f1551e03921f2122865079b": {
+    "seen_at": "2027-01-01T10:01:18.717858+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts|868f333137adb39558345b1a83d21bb4210f68dd54ca12ad5c7e2843812654b9": {
+    "seen_at": "2027-01-01T10:01:18.717862+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened|a48b529a3aa8c696cb0412f50f52d41d4d0288f706868de5033d5f23a206f27d": {
+    "seen_at": "2027-01-01T10:01:18.717865+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html|e91e192992de8e33bcc4018438992247d121d4ef82b17f334ff79d1ba847f734": {
+    "seen_at": "2027-01-01T10:01:18.717869+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html|4ad5db5e69c1dbc7232e8fffb9184f0e847ba69e75a17eda3c3c4869d0ad1b47": {
+    "seen_at": "2027-01-01T10:01:18.717873+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html|0d68a493840b3748fbb5548032e2bf921e1a1e989b59425f41eac5d383638c03": {
+    "seen_at": "2027-01-01T10:01:18.717876+00:00",
+    "source": "thehackernews"
   }
 }
