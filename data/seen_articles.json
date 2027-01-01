@@ -10946,5 +10946,9 @@
   "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people|f627fd0ef849de5bf10fc8651b892809c67bd8dc7ba8be360879b1b4f303a82f": {
     "seen_at": "2026-12-31T21:43:18.974801+00:00",
     "source": "securityweek"
+  },
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html|bb1ebc1fa221ba34ece13385b0e638a2cdf612b69e4726b1b2101f3dcfd7861a": {
+    "seen_at": "2027-01-01T02:25:40.161151+00:00",
+    "source": "thehackernews"
   }
 }
