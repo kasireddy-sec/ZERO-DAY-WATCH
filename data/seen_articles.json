@@ -10982,5 +10982,33 @@
   "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html|0d68a493840b3748fbb5548032e2bf921e1a1e989b59425f41eac5d383638c03": {
     "seen_at": "2027-01-01T10:01:18.717876+00:00",
     "source": "thehackernews"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies|b228b4e684a43cd5c894f5a921a0984a0c667eea91a194dbf9f24939adefcbb5": {
+    "seen_at": "2027-01-01T18:24:32.992857+00:00",
+    "source": "bleepingcomputer"
+  },
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html|6b53517277c65cfc28665531e3029fd4d284d6de52b1cb8b36a6278ccc009f3f": {
+    "seen_at": "2027-01-01T18:24:32.992883+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html|39449aca0f3d80d66754c4b8000de6ea8c4a5b6fccce40e19a8a34648546be12": {
+    "seen_at": "2027-01-01T18:24:32.992888+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html|e4baf7594493ec66b3fe692009e9afdc22bbc4506b85dcaf9eb2bacb8c48287a": {
+    "seen_at": "2027-01-01T18:24:32.992891+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html|04df7f313fdfb8818975c5c8f57324cb099c3fab153c133f3466a98f687fd9ae": {
+    "seen_at": "2027-01-01T18:24:32.992894+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html|297f8b77a0b4c1cd8968be690216d4cdef5ec45c78294d64dd1f4fdbf43414e6": {
+    "seen_at": "2027-01-01T18:24:32.992897+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html|00131a4a958efb10b2c698a9d73d29cb046896c6fe643111bfca13dc484e6262": {
+    "seen_at": "2027-01-01T18:24:32.992929+00:00",
+    "source": "thehackernews"
   }
 }
