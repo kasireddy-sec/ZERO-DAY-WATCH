@@ -11014,5 +11014,21 @@
   "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html|fc98021c8025321027c669b0814e1a0170d6d461eebf0db7a07355062bb95098": {
     "seen_at": "2027-01-02T05:11:25.206478+00:00",
     "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html|4079da2263288b2f856685098c7680a203a64b64e6e2cf8d1c0375883b56729f": {
+    "seen_at": "2027-01-02T12:32:24.834187+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html|e66f2c1a8f6c3e288f9e7e342084d4c476e7a9c135a5dfe16e771595cfd373bc": {
+    "seen_at": "2027-01-02T12:32:24.834208+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html|21192bd919171afa1ecc3ca915cb4109effe4e717961df6b1759092ce0749c6a": {
+    "seen_at": "2027-01-02T12:32:24.834215+00:00",
+    "source": "thehackernews"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html|da5f7a7eba99668fb232a285e116e53fc86f7dc884557bbfa5045ca698320695": {
+    "seen_at": "2027-01-02T12:32:24.834250+00:00",
+    "source": "thehackernews"
   }
 }
