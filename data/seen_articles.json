@@ -11010,5 +11010,9 @@
   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html|00131a4a958efb10b2c698a9d73d29cb046896c6fe643111bfca13dc484e6262": {
     "seen_at": "2027-01-01T18:24:32.992929+00:00",
     "source": "thehackernews"
+  },
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html|fc98021c8025321027c669b0814e1a0170d6d461eebf0db7a07355062bb95098": {
+    "seen_at": "2027-01-02T05:11:25.206478+00:00",
+    "source": "thehackernews"
   }
 }
